@@ -3,10 +3,11 @@ scheme:
   id: pyarchinit-struttura-6.13
   authority: pyArchInit
   origin: external
-  version: 5.21.0-alpha
+  version: 5.33.4-alpha
   lifecycle: proposed
   curators:
   - '@zalmoxes-laran'
+  - '@enzococca'
   labels:
     it: pyArchInit — Scheda Struttura, 6.13 Manufatti
     en: pyArchInit — Scheda Struttura, list 6.13 «Manufatti»
