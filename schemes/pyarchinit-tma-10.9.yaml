@@ -3,13 +3,14 @@ scheme:
   id: pyarchinit-tma-10.9
   authority: pyArchInit
   origin: external
-  version: 5.21.0-alpha
+  version: 5.33.4-alpha
   lifecycle: proposed
   curators:
   - '@zalmoxes-laran'
+  - '@enzococca'
   labels:
-    it: pyArchInit — Scheda TMA, 10.9 Tipo fotografia
-    en: pyArchInit — Scheda TMA, list 10.9 «Tipo fotografia»
+    it: pyArchInit — Scheda TMA, 10.9 Tipo disegno
+    en: pyArchInit — Scheda TMA, list 10.9 «Tipo disegno»
   status: resolvable
   uri: https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.9/
   license: GPL-2.0-or-later
