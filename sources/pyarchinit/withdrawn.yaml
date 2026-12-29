@@ -1,0 +1,1740 @@
+# Concetti pubblicati che pyArchInit non ha più: restano nei moduli con owl:deprecated true.
+# tools/pyarchinit_thesaurus_to_skos.py aggiunge le voci; `replaced_by` lo scrive una persona
+# (<scheda>/<lista>/<voce>) quando un'altra voce dice la stessa cosa.
+withdrawn:
+- concept: campioni/4.1/oss-osso-animale
+  table: campioni_table
+  notation: OSS
+  labels:
+    it: Osso animale
+  definitions:
+    it: Tipo di campione — Osso animale
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: campioni/4.1/oss
+- concept: campioni/4.1/oss-osso-umano
+  table: campioni_table
+  notation: OSS
+  labels:
+    it: Osso umano
+  definitions:
+    it: Tipo di campione — Osso umano
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: campioni/4.1/osu
+- concept: documentazione/9.2/fot-fotogrammetria
+  table: documentazione_table
+  notation: FOT
+  labels:
+    it: Fotogrammetria
+  definitions:
+    it: Sorgente della documentazione — Fotogrammetria
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), documentazione_table 9.2 «Sorgente»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: documentazione/9.2/fot
+- concept: documentazione/9.2/fot-fotogrammetria-da-drone
+  table: documentazione_table
+  notation: FOT
+  labels:
+    it: Fotogrammetria da drone
+  definitions:
+    it: Sorgente della documentazione — Fotogrammetria da drone
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), documentazione_table 9.2 «Sorgente»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: documentazione/9.2/fod
+- concept: fauna/13.1/ctx1
+  table: fauna_table
+  notation: CTX1
+  labels:
+    en: Primary deposit
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.1 «Contesto»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+- concept: fauna/13.1/ctx2
+  table: fauna_table
+  notation: CTX2
+  labels:
+    en: Secondary deposit
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.1 «Contesto»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+- concept: fauna/13.2/mth1
+  table: fauna_table
+  notation: MTH1
+  labels:
+    en: Manual collection
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.2 «Metodologia
+    recupero», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: fauna/13.2/manuale
+- concept: fauna/13.2/mth2
+  table: fauna_table
+  notation: MTH2
+  labels:
+    en: Sieving
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.2 «Metodologia
+    recupero», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: fauna/13.2/setaccio
+- concept: fauna/13.3/acc1
+  table: fauna_table
+  notation: ACC1
+  labels:
+    en: Natural accumulation
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.3 «Tipologia
+    accumulo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: fauna/13.3/naturale
+- concept: fauna/13.3/acc2
+  table: fauna_table
+  notation: ACC2
+  labels:
+    en: Anthropic accumulation
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.3 «Tipologia
+    accumulo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: fauna/13.3/antropico
+- concept: fauna/13.4/dep1
+  table: fauna_table
+  notation: DEP1
+  labels:
+    en: Primary deposition
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.4 «Deposizione»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: fauna/13.4/primaria
+- concept: fauna/13.4/dep2
+  table: fauna_table
+  notation: DEP2
+  labels:
+    en: Secondary deposition
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.4 «Deposizione»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: fauna/13.4/secondaria
+- concept: fauna/13.5/frg1
+  table: fauna_table
+  notation: FRG1
+  labels:
+    en: Complete
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.5 «Stato frammentazione»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: fauna/13.5/integro
+- concept: fauna/13.5/frg2
+  table: fauna_table
+  notation: FRG2
+  labels:
+    en: Fragmented
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.5 «Stato frammentazione»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: fauna/13.5/frammentato
+- concept: fauna/13.6/con1
+  table: fauna_table
+  notation: CON1
+  labels:
+    en: Good
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.6 «Stato conservazione»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: fauna/13.6/buono
+- concept: fauna/13.6/con2
+  table: fauna_table
+  notation: CON2
+  labels:
+    en: Poor
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.6 «Stato conservazione»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: fauna/13.6/cattivo
+- concept: fauna/13.7/rel1
+  table: fauna_table
+  notation: REL1
+  labels:
+    en: High reliability
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.7 «Affidabilità
+    stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: fauna/13.7/alta
+- concept: fauna/13.7/rel2
+  table: fauna_table
+  notation: REL2
+  labels:
+    en: Low reliability
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.7 «Affidabilità
+    stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: fauna/13.7/bassa
+- concept: fauna/13.8/cmb1
+  table: fauna_table
+  notation: CMB1
+  labels:
+    en: Present
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.8 «Tracce combustione»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: fauna/13.8/presenti
+- concept: fauna/13.8/cmb2
+  table: fauna_table
+  notation: CMB2
+  labels:
+    en: Absent
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.8 «Tracce combustione»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: fauna/13.8/assenti
+- concept: fauna/13.9/tcm1
+  table: fauna_table
+  notation: TCM1
+  labels:
+    en: Carbonized
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.9 «Tipo combustione»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: fauna/13.9/carbonizzazione
+- concept: fauna/13.9/tcm2
+  table: fauna_table
+  notation: TCM2
+  labels:
+    en: Calcined
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.9 «Tipo combustione»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: fauna/13.9/calcinazione
+- concept: fauna/13.10/anc1
+  table: fauna_table
+  notation: ANC1
+  labels:
+    en: In connection
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.10 «Connessione
+    anatomica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: fauna/13.10/si
+- concept: fauna/13.10/anc2
+  table: fauna_table
+  notation: ANC2
+  labels:
+    en: Disarticulated
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.10 «Connessione
+    anatomica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: fauna/13.10/no
+- concept: fauna/13.11/bt
+  table: fauna_table
+  notation: BT
+  labels:
+    en: Bos taurus
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: fauna/13.11/bos-taurus
+- concept: fauna/13.11/oa
+  table: fauna_table
+  notation: OA
+  labels:
+    en: Ovis aries
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: fauna/13.11/ovis-aries
+- concept: fauna/13.12/psi1
+  table: fauna_table
+  notation: PSI1
+  labels:
+    en: Adult
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche
+    (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+- concept: fauna/13.12/psi2
+  table: fauna_table
+  notation: PSI2
+  labels:
+    en: Juvenile
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche
+    (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+- concept: individui/8.1/rec-reclinato-all-indietro
+  table: individui_table
+  notation: REC
+  labels:
+    it: Reclinato all'indietro
+  definitions:
+    it: Posizione del cranio — Reclinato all'indietro
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.1 «Orientamento
+    del cranio», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: individui/8.1/rei
+- concept: individui/8.1/rec-reclinato-in-avanti
+  table: individui_table
+  notation: REC
+  labels:
+    it: Reclinato in avanti
+  definitions:
+    it: Posizione del cranio — Reclinato in avanti
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.1 «Orientamento
+    del cranio», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: individui/8.1/rec
+- concept: individui/8.1/ruo-ruotato-a-destra
+  table: individui_table
+  notation: RUO
+  labels:
+    it: Ruotato a destra
+  definitions:
+    it: Posizione del cranio — Ruotato a destra
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.1 «Orientamento
+    del cranio», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: individui/8.1/ruo
+- concept: individui/8.1/ruo-ruotato-a-sinistra
+  table: individui_table
+  notation: RUO
+  labels:
+    it: Ruotato a sinistra
+  definitions:
+    it: Posizione del cranio — Ruotato a sinistra
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.1 «Orientamento
+    del cranio», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: individui/8.1/rus
+- concept: individui/8.2/dec-decubito-laterale-destro
+  table: individui_table
+  notation: DEC
+  labels:
+    it: Decubito laterale destro
+  definitions:
+    it: Posizione dello scheletro — Decubito laterale destro
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.2 «Posizione
+    del corpo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: individui/8.2/dec
+- concept: individui/8.2/dec-decubito-laterale-sinistro
+  table: individui_table
+  notation: DEC
+  labels:
+    it: Decubito laterale sinistro
+  definitions:
+    it: Posizione dello scheletro — Decubito laterale sinistro
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.2 «Posizione
+    del corpo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: individui/8.2/dls
+- concept: individui/8.4/fle-flessi-sul-bacino
+  table: individui_table
+  notation: FLE
+  labels:
+    it: Flessi sul bacino
+  definitions:
+    it: Posizione degli arti superiori — Flessi sul bacino
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.4 «Posizione
+    degli arti superiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: individui/8.4/fle
+- concept: individui/8.4/fle-flessi-sul-torace
+  table: individui_table
+  notation: FLE
+  labels:
+    it: Flessi sul torace
+  definitions:
+    it: Posizione degli arti superiori — Flessi sul torace
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.4 «Posizione
+    degli arti superiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: individui/8.4/flt
+- concept: individui/8.4/inc-incrociati-sul-bacino
+  table: individui_table
+  notation: INC
+  labels:
+    it: Incrociati sul bacino
+  definitions:
+    it: Posizione degli arti superiori — Incrociati sul bacino
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.4 «Posizione
+    degli arti superiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: individui/8.4/inc
+- concept: individui/8.4/inc-incrociati-sul-torace
+  table: individui_table
+  notation: INC
+  labels:
+    it: Incrociati sul torace
+  definitions:
+    it: Posizione degli arti superiori — Incrociati sul torace
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.4 «Posizione
+    degli arti superiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: individui/8.4/ict
+- concept: individui/8.5/dis-distesi-e-incrociati
+  table: individui_table
+  notation: DIS
+  labels:
+    it: Distesi e incrociati
+  definitions:
+    it: Posizione degli arti inferiori — Distesi e incrociati
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.5 «Posizione
+    degli arti inferiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: individui/8.5/dii
+- concept: individui/8.5/dis-distesi-e-paralleli
+  table: individui_table
+  notation: DIS
+  labels:
+    it: Distesi e paralleli
+  definitions:
+    it: Posizione degli arti inferiori — Distesi e paralleli
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.5 «Posizione
+    degli arti inferiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: individui/8.5/dis
+- concept: individui/8.5/fle-flessi-a-destra
+  table: individui_table
+  notation: FLE
+  labels:
+    it: Flessi a destra
+  definitions:
+    it: Posizione degli arti inferiori — Flessi a destra
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.5 «Posizione
+    degli arti inferiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: individui/8.5/fle
+- concept: individui/8.5/fle-flessi-a-sinistra
+  table: individui_table
+  notation: FLE
+  labels:
+    it: Flessi a sinistra
+  definitions:
+    it: Posizione degli arti inferiori — Flessi a sinistra
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.5 «Posizione
+    degli arti inferiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: individui/8.5/fls
+- concept: inventario-materiali/3.1/med
+  table: inventario_materiali_table
+  notation: Med
+  labels:
+    it: Medioadriatica
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table
+    3.1 «Tipo reperto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: inventario-materiali/3.2/med
+- concept: inventario-materiali/3.1/sia
+  table: inventario_materiali_table
+  notation: Sia
+  labels:
+    it: Sigillata africana
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table
+    3.1 «Tipo reperto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: inventario-materiali/3.2/tsa
+- concept: inventario-materiali/3.7/ver-vernice-nera
+  table: inventario_materiali_table
+  notation: VER
+  labels:
+    it: Vernice nera
+  definitions:
+    it: Tipo di tecnologia — Vernice nera
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table
+    3.7 «Tipo tecnologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: inventario-materiali/3.7/ver
+- concept: inventario-materiali/3.7/ver-vernice-rossa
+  table: inventario_materiali_table
+  notation: VER
+  labels:
+    it: Vernice rossa
+  definitions:
+    it: Tipo di tecnologia — Vernice rossa
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table
+    3.7 «Tipo tecnologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: inventario-materiali/3.7/vro
+- concept: inventario-materiali/3.8/par-parete-esterna
+  table: inventario_materiali_table
+  notation: PAR
+  labels:
+    it: Parete esterna
+  definitions:
+    it: Posizione della tecnologia — Parete esterna
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table
+    3.8 «Posizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: inventario-materiali/3.8/pae
+- concept: inventario-materiali/3.8/par-parete-interna
+  table: inventario_materiali_table
+  notation: PAR
+  labels:
+    it: Parete interna
+  definitions:
+    it: Posizione della tecnologia — Parete interna
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table
+    3.8 «Posizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: inventario-materiali/3.8/par
+- concept: inventario-materiali/3.8/sup-superficie-esterna
+  table: inventario_materiali_table
+  notation: SUP
+  labels:
+    it: Superficie esterna
+  definitions:
+    it: Posizione della tecnologia — Superficie esterna
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table
+    3.8 «Posizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: inventario-materiali/3.8/sue
+- concept: inventario-materiali/3.8/sup-superficie-interna
+  table: inventario_materiali_table
+  notation: SUP
+  labels:
+    it: Superficie interna
+  definitions:
+    it: Posizione della tecnologia — Superficie interna
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table
+    3.8 «Posizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: inventario-materiali/3.8/sup
+- concept: inventario-materiali/3.9/num-numero-di-esemplari
+  table: inventario_materiali_table
+  notation: NUM
+  labels:
+    it: Numero di esemplari
+  definitions:
+    it: Tipo di quantità — Numero di esemplari
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table
+    3.9 «Tipo quantità», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: inventario-materiali/3.9/nes
+- concept: inventario-materiali/3.9/num-numero-di-frammenti
+  table: inventario_materiali_table
+  notation: NUM
+  labels:
+    it: Numero di frammenti
+  definitions:
+    it: Tipo di quantità — Numero di frammenti
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table
+    3.9 «Tipo quantità», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: inventario-materiali/3.9/num
+- concept: inventario-materiali/3.9/num-numero-minimo-di-individui
+  table: inventario_materiali_table
+  notation: NUM
+  labels:
+    it: Numero minimo di individui
+  definitions:
+    it: Tipo di quantità — Numero minimo di individui
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table
+    3.9 «Tipo quantità», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: inventario-materiali/3.9/nmi
+- concept: inventario-materiali/3.10/percentuale
+  table: inventario_materiali_table
+  notation: '%'
+  labels:
+    it: Percentuale
+  definitions:
+    it: Unità di misura — Percentuale
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table
+    3.10 «Tecnologie - Unità di misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: inventario-materiali/3.10/pct
+- concept: lapidei/5.2/mar-marmo-bianco
+  table: inventario_lapidei_table
+  notation: MAR
+  labels:
+    it: Marmo bianco
+  definitions:
+    it: Materiale del lapideo — Marmo bianco
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.2
+    «Materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: lapidei/5.2/mar
+- concept: lapidei/5.2/mar-marmo-colorato
+  table: inventario_lapidei_table
+  notation: MAR
+  labels:
+    it: Marmo colorato
+  definitions:
+    it: Materiale del lapideo — Marmo colorato
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.2
+    «Materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: lapidei/5.2/mac
+- concept: pottery/11.8/bs
+  table: Pottery
+  notation: BS
+  labels:
+    de: Schwarzer Überzug
+    en: Black slipped
+    it: Ingobbio nero
+  definitions:
+    de: Schwarzer Überzug Oberflächenbehandlung
+    en: Black slipped surface treatment
+    it: Trattamento superficie ingobbio nero
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.8 «Trattamento superficie»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: pottery/11.8/slb
+- concept: pottery/11.8/ws
+  table: Pottery
+  notation: WS
+  labels:
+    de: Weißer Überzug
+    en: White slipped
+    it: Ingobbio bianco
+  definitions:
+    de: Weißer Überzug Oberflächenbehandlung
+    en: White slipped surface treatment
+    it: Trattamento superficie ingobbio bianco
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.8 «Trattamento superficie»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: pottery/11.8/slw
+- concept: sito/1.1/sop
+  table: site_table
+  notation: Sop
+  labels:
+    it: Sondaggi preventivi
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione
+    sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: sito/1.1/son
+- concept: sito/1.1/trp
+  table: site_table
+  notation: Trp
+  labels:
+    it: Trincee preventive
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione
+    sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: sito/1.1/tri
+- concept: struttura/6.3/sa-struttura-abitativa
+  table: struttura_table
+  notation: SA
+  labels:
+    it: Struttura abitativa
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: struttura/6.3/sa
+- concept: struttura/6.3/sa-struttura-agricola
+  table: struttura_table
+  notation: SA
+  labels:
+    it: Struttura Agricola
+  definitions:
+    it: La sigla SA indica una struttura agricola
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: struttura/6.3/sag
+- concept: struttura/6.6/cap
+  table: struttura_table
+  notation: CAP
+  labels:
+    it: Cappuccina
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia
+    elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tomba/7.4/cap
+- concept: struttura/6.6/cl-canale-libatorio
+  table: struttura_table
+  notation: CL
+  labels:
+    it: Canale libatorio
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia
+    elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: struttura/6.6/cl
+- concept: struttura/6.6/cl-cassa-laterizia
+  table: struttura_table
+  notation: CL
+  labels:
+    it: Cassa laterizia
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia
+    elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tomba/7.4/cas
+- concept: struttura/6.6/tnt
+  table: struttura_table
+  notation: TNT
+  labels:
+    it: Taglio nuda terra
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia
+    elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tomba/7.4/tnt
+- concept: struttura/6.9/arc-architrave
+  table: struttura_table
+  notation: ARC
+  labels:
+    it: Architrave
+  definitions:
+    it: Elementi architettonici — Architrave
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi
+    architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: struttura/6.9/acv
+- concept: struttura/6.9/arc-arco
+  table: struttura_table
+  notation: ARC
+  labels:
+    it: Arco
+  definitions:
+    it: Elementi architettonici — Arco
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi
+    architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: struttura/6.9/arc
+- concept: struttura/6.11/est-esterno
+  table: struttura_table
+  notation: EST
+  labels:
+    it: Esterno
+  definitions:
+    it: Prospetto — Esterno
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto
+    ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: struttura/6.11/esn
+- concept: struttura/6.11/nor-nord
+  table: struttura_table
+  notation: NOR
+  labels:
+    it: Nord
+  definitions:
+    it: Prospetto — Nord
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto
+    ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: struttura/6.11/nor
+- concept: struttura/6.11/nor-nord-est
+  table: struttura_table
+  notation: NOR
+  labels:
+    it: Nord-est
+  definitions:
+    it: Prospetto — Nord-est
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto
+    ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: struttura/6.11/ne
+- concept: struttura/6.11/nor-nord-ovest
+  table: struttura_table
+  notation: NOR
+  labels:
+    it: Nord-ovest
+  definitions:
+    it: Prospetto — Nord-ovest
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto
+    ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: struttura/6.11/no
+- concept: struttura/6.11/sud-sud-est
+  table: struttura_table
+  notation: SUD
+  labels:
+    it: Sud-est
+  definitions:
+    it: Prospetto — Sud-est
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto
+    ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: struttura/6.11/se
+- concept: struttura/6.11/sud-sud-ovest
+  table: struttura_table
+  notation: SUD
+  labels:
+    it: Sud-ovest
+  definitions:
+    it: Prospetto — Sud-ovest
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto
+    ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: struttura/6.11/so
+- concept: struttura/6.12/mal-malta-di-calce
+  table: struttura_table
+  notation: MAL
+  labels:
+    it: Malta di calce
+  definitions:
+    it: Elemento costitutivo — Malta di calce
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi
+    costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: struttura/6.12/mal
+- concept: struttura/6.12/mal-malta-di-terra
+  table: struttura_table
+  notation: MAL
+  labels:
+    it: Malta di terra
+  definitions:
+    it: Elemento costitutivo — Malta di terra
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi
+    costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: struttura/6.12/mat
+- concept: struttura/6.12/pie-pietra-sbozzata
+  table: struttura_table
+  notation: PIE
+  labels:
+    it: Pietra sbozzata
+  definitions:
+    it: Elemento costitutivo — Pietra sbozzata
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi
+    costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: struttura/6.12/pie
+- concept: struttura/6.12/pie-pietra-squadrata
+  table: struttura_table
+  notation: PIE
+  labels:
+    it: Pietra squadrata
+  definitions:
+    it: Elemento costitutivo — Pietra squadrata
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi
+    costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: struttura/6.12/psq
+- concept: struttura/6.15/ret-rettangolare
+  table: struttura_table
+  notation: RET
+  labels:
+    it: Rettangolare
+  definitions:
+    it: Sviluppo planimetrico — Rettangolare
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.15 «Sviluppo
+    planimetrico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: struttura/6.15/rtg
+- concept: struttura/6.15/ret-rettilineo
+  table: struttura_table
+  notation: RET
+  labels:
+    it: Rettilineo
+  definitions:
+    it: Sviluppo planimetrico — Rettilineo
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.15 «Sviluppo
+    planimetrico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: struttura/6.15/ret
+- concept: tma/10.1/dep-deposito-di-scavo
+  table: tma_materiali_archeologici
+  notation: DEP
+  labels:
+    it: Deposito di scavo
+  definitions:
+    it: Denominazione collocazione — Deposito di scavo
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici
+    10.1 «Denominazione collocazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.1/dep
+- concept: tma/10.1/dep-deposito-universitario
+  table: tma_materiali_archeologici
+  notation: DEP
+  labels:
+    it: Deposito universitario
+  definitions:
+    it: Denominazione collocazione — Deposito universitario
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici
+    10.1 «Denominazione collocazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.1/dun
+- concept: tma/10.1/mag-magazzino-comunale
+  table: tma_materiali_archeologici
+  notation: MAG
+  labels:
+    it: Magazzino comunale
+  definitions:
+    it: Denominazione collocazione — Magazzino comunale
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici
+    10.1 «Denominazione collocazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.1/mag
+- concept: tma/10.1/mag-magazzino-della-soprintendenza
+  table: tma_materiali_archeologici
+  notation: MAG
+  labels:
+    it: Magazzino della soprintendenza
+  definitions:
+    it: Denominazione collocazione — Magazzino della soprintendenza
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici
+    10.1 «Denominazione collocazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.1/mso
+- concept: tma/10.4/eta-eta-contemporanea
+  table: tma_materiali_archeologici
+  notation: ETÀ
+  labels:
+    it: Età contemporanea
+  definitions:
+    it: Fascia cronologica — Età contemporanea
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici
+    10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.4/eco
+- concept: tma/10.4/eta-eta-del-bronzo
+  table: tma_materiali_archeologici
+  notation: ETÀ
+  labels:
+    it: Età del Bronzo
+  definitions:
+    it: Fascia cronologica — Età del Bronzo
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici
+    10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.4/eta
+- concept: tma/10.4/eta-eta-del-ferro
+  table: tma_materiali_archeologici
+  notation: ETÀ
+  labels:
+    it: Età del Ferro
+  definitions:
+    it: Fascia cronologica — Età del Ferro
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici
+    10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.4/efe
+- concept: tma/10.4/eta-eta-etrusca
+  table: tma_materiali_archeologici
+  notation: ETÀ
+  labels:
+    it: Età etrusca
+  definitions:
+    it: Fascia cronologica — Età etrusca
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici
+    10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.4/eet
+- concept: tma/10.4/eta-eta-moderna
+  table: tma_materiali_archeologici
+  notation: ETÀ
+  labels:
+    it: Età moderna
+  definitions:
+    it: Fascia cronologica — Età moderna
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici
+    10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.4/emo
+- concept: tma/10.4/eta-eta-romana
+  table: tma_materiali_archeologici
+  notation: ETÀ
+  labels:
+    it: Età romana
+  definitions:
+    it: Fascia cronologica — Età romana
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici
+    10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.4/ero
+- concept: tma/10.5/ass
+  table: tma_materiali_archeologici
+  notation: ASS
+  labels:
+    it: Assistenza archeologica
+  definitions:
+    it: Denominazione scavo — Assistenza archeologica
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici
+    10.5 «Denominazione scavo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+- concept: tma/10.5/ric
+  table: tma_materiali_archeologici
+  notation: RIC
+  labels:
+    it: Ricognizione di superficie
+  definitions:
+    it: Denominazione scavo — Ricognizione di superficie
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici
+    10.5 «Denominazione scavo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.6/ric
+- concept: tma/10.5/sag
+  table: tma_materiali_archeologici
+  notation: SAG
+  labels:
+    it: Saggio di verifica
+  definitions:
+    it: Denominazione scavo — Saggio di verifica
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici
+    10.5 «Denominazione scavo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+- concept: tma/10.5/sca-scavo-archeologico
+  table: tma_materiali_archeologici
+  notation: SCA
+  labels:
+    it: Scavo archeologico
+  definitions:
+    it: Denominazione scavo — Scavo archeologico
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici
+    10.5 «Denominazione scavo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+- concept: tma/10.5/sca-scavo-d-emergenza
+  table: tma_materiali_archeologici
+  notation: SCA
+  labels:
+    it: Scavo d'emergenza
+  definitions:
+    it: Denominazione scavo — Scavo d'emergenza
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici
+    10.5 «Denominazione scavo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+- concept: tma/10.9/fot-fotografia-d-insieme
+  table: tma_materiali_archeologici
+  notation: FOT
+  labels:
+    it: Fotografia d'insieme
+  definitions:
+    it: Tipo di fotografia — Fotografia d'insieme
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici
+    10.9 «Tipo fotografia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.8/fin
+- concept: tma/10.9/fot-fotografia-di-cantiere
+  table: tma_materiali_archeologici
+  notation: FOT
+  labels:
+    it: Fotografia di cantiere
+  definitions:
+    it: Tipo di fotografia — Fotografia di cantiere
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici
+    10.9 «Tipo fotografia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.8/fca
+- concept: tma/10.9/fot-fotografia-di-dettaglio
+  table: tma_materiali_archeologici
+  notation: FOT
+  labels:
+    it: Fotografia di dettaglio
+  definitions:
+    it: Tipo di fotografia — Fotografia di dettaglio
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici
+    10.9 «Tipo fotografia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.8/fde
+- concept: tma/10.9/fot-fotografia-digitale
+  table: tma_materiali_archeologici
+  notation: FOT
+  labels:
+    it: Fotografia digitale
+  definitions:
+    it: Tipo di fotografia — Fotografia digitale
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici
+    10.9 «Tipo fotografia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.8/fot
+- concept: tma/10.9/fot-fotopiano
+  table: tma_materiali_archeologici
+  notation: FOT
+  labels:
+    it: Fotopiano
+  definitions:
+    it: Tipo di fotografia — Fotopiano
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici
+    10.9 «Tipo fotografia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.8/fpi
+- concept: tma/10.9/mac
+  table: tma_materiali_archeologici
+  notation: MAC
+  labels:
+    it: Macrofotografia
+  definitions:
+    it: Tipo di fotografia — Macrofotografia
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici
+    10.9 «Tipo fotografia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.8/mac
+- concept: tma/10.11/cer-ceramica-da-fuoco
+  table: tma_materiali_ripetibili
+  notation: CER
+  labels:
+    it: Ceramica da fuoco
+  definitions:
+    it: Classe — Ceramica da fuoco
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.11
+    «Classe», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.11/cfu
+- concept: tma/10.11/cer-ceramica-fine
+  table: tma_materiali_ripetibili
+  notation: CER
+  labels:
+    it: Ceramica fine
+  definitions:
+    it: Classe — Ceramica fine
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.11
+    «Classe», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.11/cer
+- concept: tma/10.11/cer-ceramica-grezza
+  table: tma_materiali_ripetibili
+  notation: CER
+  labels:
+    it: Ceramica grezza
+  definitions:
+    it: Classe — Ceramica grezza
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.11
+    «Classe», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.11/cgr
+- concept: tma/10.11/cer-ceramica-invetriata
+  table: tma_materiali_ripetibili
+  notation: CER
+  labels:
+    it: Ceramica invetriata
+  definitions:
+    it: Classe — Ceramica invetriata
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.11
+    «Classe», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.11/cin
+- concept: tma/10.13/fra-frammento-di-ansa
+  table: tma_materiali_ripetibili
+  notation: FRA
+  labels:
+    it: Frammento di ansa
+  definitions:
+    it: Definizione — Frammento di ansa
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.13
+    «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.13/fan
+- concept: tma/10.13/fra-frammento-di-coppo
+  table: tma_materiali_ripetibili
+  notation: FRA
+  labels:
+    it: Frammento di coppo
+  definitions:
+    it: Definizione — Frammento di coppo
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.13
+    «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.13/fco
+- concept: tma/10.13/fra-frammento-di-fondo
+  table: tma_materiali_ripetibili
+  notation: FRA
+  labels:
+    it: Frammento di fondo
+  definitions:
+    it: Definizione — Frammento di fondo
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.13
+    «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.13/ffo
+- concept: tma/10.13/fra-frammento-di-orlo
+  table: tma_materiali_ripetibili
+  notation: FRA
+  labels:
+    it: Frammento di orlo
+  definitions:
+    it: Definizione — Frammento di orlo
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.13
+    «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.13/for
+- concept: tma/10.13/fra-frammento-di-parete
+  table: tma_materiali_ripetibili
+  notation: FRA
+  labels:
+    it: Frammento di parete
+  definitions:
+    it: Definizione — Frammento di parete
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.13
+    «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.13/fra
+- concept: tma/10.13/fra-frammento-di-tegola
+  table: tma_materiali_ripetibili
+  notation: FRA
+  labels:
+    it: Frammento di tegola
+  definitions:
+    it: Definizione — Frammento di tegola
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.13
+    «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tma/10.13/fte
+- concept: tomba/7.3/las-lastra
+  table: tomba_table
+  notation: LAS
+  labels:
+    it: Lastra
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.3 «Tipo copertura»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tomba/7.3/las
+- concept: tomba/7.3/las-lastre-litiche
+  table: tomba_table
+  notation: LAS
+  labels:
+    it: Lastre litiche
+  definitions:
+    it: Tipo di copertura — Lastre litiche
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.3 «Tipo copertura»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: tomba/7.3/lli
+- concept: us/2.3/acf-riempimento-argilloso-di-colore-scuro-con-carboni-frammenti-ceramici-e-frammenti-laterizi
+  table: us_table
+  notation: ACF
+  labels:
+    it: Riempimento argilloso di colore scuro con carboni, frammenti ceramici e frammenti laterizi
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/acf
+- concept: us/2.3/acf-strato-argilloso-di-colore-scuro-con-carboni-frammenti-ceramici-e-frammenti-laterizi
+  table: us_table
+  notation: acf
+  labels:
+    it: Strato argilloso di colore scuro con carboni, frammenti ceramici e frammenti laterizi
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/sacf
+- concept: us/2.3/ass
+  table: us_table
+  notation: Ass
+  labels:
+    it: Assito di legno
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.4/ass
+- concept: us/2.3/blo
+  table: us_table
+  notation: Blo
+  labels:
+    it: Blocco di malta
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.4/blo
+- concept: us/2.3/cav
+  table: us_table
+  notation: Cav
+  labels:
+    it: Cavi
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.4/cav
+- concept: us/2.3/elc
+  table: us_table
+  notation: Elc
+  labels:
+    it: Elemento in cemento
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.4/elc
+- concept: us/2.3/mat
+  table: us_table
+  notation: Mat
+  labels:
+    it: Materiali eterogenei
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.4/mat
+- concept: us/2.3/reb
+  table: us_table
+  notation: Reb
+  labels:
+    it: Reperto in bronzo
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+- concept: us/2.3/rec
+  table: us_table
+  notation: Rec
+  labels:
+    it: Reperto ceramico
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: inventario-materiali/3.1/rc
+- concept: us/2.3/rel
+  table: us_table
+  notation: Rel
+  labels:
+    it: Reperto litico
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+- concept: us/2.3/reo-reperto-in-osso
+  table: us_table
+  notation: reo
+  labels:
+    it: Reperto in osso
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+- concept: us/2.3/reo-reperto-osteologico
+  table: us_table
+  notation: Reo
+  labels:
+    it: Reperto osteologico
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+- concept: us/2.3/rep
+  table: us_table
+  notation: Rep
+  labels:
+    it: Reperto generico
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+- concept: us/2.3/reu
+  table: us_table
+  notation: Reu
+  labels:
+    it: Reperto osteologico umano
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+- concept: us/2.3/rie
+  table: us_table
+  notation: Rie
+  labels:
+    it: Riempimento
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/ri
+- concept: us/2.3/sm
+  table: us_table
+  notation: SM
+  labels:
+    it: Struttura in muratura
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.4/sm
+- concept: us/2.3/spc-strato-di-pietre-e-ciottoli
+  table: us_table
+  notation: Spc
+  labels:
+    it: Strato di pietre e ciottoli
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/spc
+- concept: us/2.3/spc-strato-di-pietre-e-frammenti-ceramici
+  table: us_table
+  notation: Spc
+  labels:
+    it: Strato di pietre e frammenti ceramici
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/spfc
+- concept: us/2.3/ssc-strato-di-sabbia-concotta
+  table: us_table
+  notation: SSC
+  labels:
+    it: Strato di sabbia concotta
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/ssc
+- concept: us/2.3/ssc-strato-di-sabbia-e-calce
+  table: us_table
+  notation: Ssc
+  labels:
+    it: Strato di sabbia e calce
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/ssk
+- concept: us/2.3/ssc-strato-di-sabbia-e-carbone
+  table: us_table
+  notation: Ssc
+  labels:
+    it: Strato di sabbia e carbone
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/ssca
+- concept: us/2.3/sta-strato-di-argilla
+  table: us_table
+  notation: Sta
+  labels:
+    it: Strato di argilla
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/sa
+- concept: us/2.3/sta-strato-di-asfalto
+  table: us_table
+  notation: Sta
+  labels:
+    it: Strato di asfalto
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/saf
+- concept: us/2.3/stc-strato-di-carbone
+  table: us_table
+  notation: STc
+  labels:
+    it: Strato di carbone
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/scar
+- concept: us/2.3/stc-strato-di-cenere
+  table: us_table
+  notation: Stc
+  labels:
+    it: Strato di cenere
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/sce
+- concept: us/2.3/stc-strato-di-ciottoli
+  table: us_table
+  notation: Stc
+  labels:
+    it: Strato di ciottoli
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/sc
+- concept: us/2.3/stc-strato-di-terra-e-carbone
+  table: us_table
+  notation: Stc
+  labels:
+    it: Strato di terra e carbone
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/stc
+- concept: us/2.3/stc-strato-di-terreno-concottato
+  table: us_table
+  notation: Stc
+  labels:
+    it: Strato di terreno concottato
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/stco
+- concept: us/2.3/stl-strato-di-laterizi
+  table: us_table
+  notation: Stl
+  labels:
+    it: Strato di laterizi
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/sla
+- concept: us/2.3/stl-strato-di-terra-e-laterizi
+  table: us_table
+  notation: Stl
+  labels:
+    it: Strato di terra e laterizi
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/stl
+- concept: us/2.3/stm-strato-di-macerie
+  table: us_table
+  notation: Stm
+  labels:
+    it: Strato di macerie
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.4/stm
+- concept: us/2.3/stm-strato-di-malta
+  table: us_table
+  notation: Stm
+  labels:
+    it: Strato di malta
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/sma
+- concept: us/2.3/stm-strato-di-terra-e-malta
+  table: us_table
+  notation: Stm
+  labels:
+    it: Strato di terra e malta
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/stma
+- concept: us/2.3/stp-strato-di-pietra
+  table: us_table
+  notation: Stp
+  labels:
+    it: Strato di pietra
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/spi
+- concept: us/2.3/stp-strato-di-pietrisco
+  table: us_table
+  notation: Stp
+  labels:
+    it: Strato di pietrisco
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/stp
+- concept: us/2.3/stp-strato-di-porfido
+  table: us_table
+  notation: Stp
+  labels:
+    it: Strato di porfido
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/spo
+- concept: us/2.3/stp-strato-di-terra-e-pietre
+  table: us_table
+  notation: Stp
+  labels:
+    it: Strato di terra e pietre
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/stpi
+- concept: us/2.3/str
+  table: us_table
+  notation: Str
+  labels:
+    it: Struttura in muratura
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.4/sm
+- concept: us/2.3/sts
+  table: us_table
+  notation: Sts
+  labels:
+    it: Strato di sabbia
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/ss
+- concept: us/2.3/stt
+  table: us_table
+  notation: Stt
+  labels:
+    it: Strato di terra
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/st
+- concept: us/2.3/tag
+  table: us_table
+  notation: Tag
+  labels:
+    it: Taglio
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/ta
+- concept: us/2.4/cr
+  table: us_table
+  notation: CR
+  labels:
+    it: Strato di crollo
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.4 «Definizione interpretata»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.3/cro
+- concept: us/2.12/buo
+  table: us_table
+  notation: Buo
+  labels:
+    it: Buono
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.12 «Stato di conservazione»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.12/cb
+- concept: us/2.12/ott
+  table: us_table
+  notation: Ott
+  labels:
+    it: Ottimo
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.12 «Stato di conservazione»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.12/co
+- concept: us/2.12/sca
+  table: us_table
+  notation: Sca
+  labels:
+    it: Scarso
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.12 «Stato di conservazione»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.12/cs
+- concept: us/2.13/cma-malacofauna
+  table: us_table
+  notation: CMa
+  labels:
+    it: Malacofauna
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.13 «Campioni», database
+    d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.13/mlf
+- concept: us/2.13/cma-malta
+  table: us_table
+  notation: Cma
+  labels:
+    it: Malta
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.13 «Campioni», database
+    d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.13/cma
+- concept: us/2.14/car-carboni
+  table: us_table
+  notation: Car
+  labels:
+    it: Carboni
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.14 «Componenti organici»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.14/crb
+- concept: us/2.14/car-grumi-di-carbone
+  table: us_table
+  notation: CAR
+  labels:
+    it: Grumi di carbone
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.14 «Componenti organici»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.14/car
+- concept: us/2.14/leg-frammenti-di-legno
+  table: us_table
+  notation: LEG
+  labels:
+    it: Frammenti di legno
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.14 «Componenti organici»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.14/leg
+- concept: us/2.14/leg-legno
+  table: us_table
+  notation: Leg
+  labels:
+    it: Legno
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.14 «Componenti organici»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.14/lgn
+- concept: us/2.14/man
+  table: us_table
+  notation: MAN
+  labels:
+    it: Grumi di manganese
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.14 «Componenti organici»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.15/man
+- concept: us/2.15/cer-ceramica
+  table: us_table
+  notation: Cer
+  labels:
+    it: Ceramica
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.15/crm
+- concept: us/2.15/cer-frammenti-ceramici
+  table: us_table
+  notation: Cer
+  labels:
+    it: Frammenti ceramici
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.15/cer
+- concept: us/2.15/int-frammenti-di-intonaco
+  table: us_table
+  notation: INT
+  labels:
+    it: Frammenti di intonaco
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.15/int
+- concept: us/2.15/int-intonaco
+  table: us_table
+  notation: Int
+  labels:
+    it: Intonaco
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.15/itn
+- concept: us/2.15/lat-frammenti-laterizi
+  table: us_table
+  notation: Lat
+  labels:
+    it: Frammenti laterizi
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.15/fla
+- concept: us/2.15/lat-laterizi
+  table: us_table
+  notation: Lat
+  labels:
+    it: Laterizi
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.15/lat
+- concept: us/2.15/ma
+  table: us_table
+  notation: Ma
+  labels:
+    it: Malta
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.15/mal
+- concept: us/2.15/mal-grumi-di-malta
+  table: us_table
+  notation: mal
+  labels:
+    it: Grumi di malta
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.15/gma
+- concept: us/2.15/mal-malta
+  table: us_table
+  notation: Mal
+  labels:
+    it: Malta
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/2.15/mal
+- concept: us/201.201/ros-rosato
+  table: us_table
+  notation: RoS
+  labels:
+    it: Rosato
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 201.201 «Colore»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/201.201/rsa
+- concept: us/201.201/ros-rosso
+  table: us_table
+  notation: Ros
+  labels:
+    it: Rosso
+  source: pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 201.201 «Colore»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.33.5-alpha
+  replaced_by: us/201.201/ros

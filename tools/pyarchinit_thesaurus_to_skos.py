@@ -10,6 +10,7 @@ opened read-only; or PostgreSQL with --dsn) and writes, for the BASE lists only:
   alignments/pyarchinit-us.yaml         proposed matches to the em-us-* modules
   sources/pyarchinit/REPORT.md          what was taken, what was left out, and
                                         every entry that could not be joined
+  sources/pyarchinit/withdrawn.yaml     the concepts pyArchInit no longer has
 
 Rules (E.D., 22 Dec 2026; method of _cc-runs/enzo/pyarchinit-thesaurus-in-skos):
 
@@ -28,6 +29,12 @@ Rules (E.D., 22 Dec 2026; method of _cc-runs/enzo/pyarchinit-thesaurus-in-skos):
 * `descrizione` becomes skos:definition of the concept when it is the
   concept's own; when it is the same for every entry of a list in a language,
   it describes the list and goes on the scheme;
+* a published IRI never disappears: a concept that is in skos/ and no longer in
+  the database is added to withdrawn.yaml and stays in its module with
+  owl:deprecated true; `replaced_by` there is written by a person and becomes
+  dct:isReplacedBy. A list with no entry left stays too, deprecated;
+* every language but the Italian is in unverified_languages until a native
+  speaker has read it (VERIFIED);
 * project lists (areas, sectors, people, places, years), yes/no lists and
   lists marked «da definire nel thesaurus del progetto» stay out: they travel
   with the import of each project.
@@ -57,6 +64,9 @@ REPO = Path(__file__).resolve().parents[1]
 BASE = "https://w3id.org/extendedmatrix/vocab/pyarchinit/"
 LICENSE_ID = "GPL-2.0-or-later"
 LICENSE_URI = URIRef("https://spdx.org/licenses/GPL-2.0-or-later.html")
+WITHDRAWN = "sources/pyarchinit/withdrawn.yaml"
+# the languages whose labels a native speaker has verified
+VERIFIED = {"it"}
 ATTRIBUTION = ("pyArchInit — thesaurus delle liste di base (tabella pyarchinit_thesaurus_sigle), "
                "di Enzo Cocca e dei contributori di pyArchInit, GPL-2.0-or-later. Portato in SKOS "
                "da Extended Matrix (CNR-ISPC, StratiGraph WP3) con tools/pyarchinit_thesaurus_to_skos.py: "
@@ -77,6 +87,7 @@ SHEETS = {
     "inventario_lapidei_table": ("lapidei", "Scheda Inventario Lapidei"),
     "documentazione_table": ("documentazione", "Scheda Documentazione"),
     "campioni_table": ("campioni", "Scheda Campioni"),
+    "ut_table": ("ut", "Scheda UT"),
 }
 
 # list names, from the field dictionary of pyArchInit (00_indice_schede and the
@@ -125,7 +136,7 @@ NAMES = {
     ("tma_materiali_archeologici", "10.4"): "Fascia cronologica",
     ("tma_materiali_archeologici", "10.5"): "Denominazione scavo",
     ("tma_materiali_archeologici", "10.6"): "Tipologia acquisizione",
-    ("tma_materiali_archeologici", "10.9"): "Tipo fotografia",
+    ("tma_materiali_archeologici", "10.8"): "Tipo fotografia", ("tma_materiali_archeologici", "10.9"): "Tipo disegno",
     ("tma_materiali_ripetibili", "10.10"): "Categoria", ("tma_materiali_ripetibili", "10.11"): "Classe",
     ("tma_materiali_ripetibili", "10.12"): "Precisazione tipologica",
     ("tma_materiali_ripetibili", "10.13"): "Definizione",
@@ -139,6 +150,10 @@ NAMES = {
     ("inventario_lapidei_table", "5.3"): "Oggetto",
     ("documentazione_table", "9.1"): "Tipo documentazione", ("documentazione_table", "9.2"): "Sorgente",
     ("campioni_table", "4.1"): "Tipo campione",
+    ("ut_table", "12.1"): "Tipo ricognizione", ("ut_table", "12.2"): "Copertura vegetazione",
+    ("ut_table", "12.3"): "Metodo GPS", ("ut_table", "12.4"): "Condizione superficie",
+    ("ut_table", "12.5"): "Accessibilità", ("ut_table", "12.6"): "Condizioni meteo",
+    ("ut_table", "12.7"): "Definizione UT",
 }
 # names not in the field dictionary: read from the values, to be confirmed by pyArchInit
 NAMES_INFERRED = {("individui_table", c) for c in ("8.1", "8.2", "8.3", "8.4", "8.5")}
@@ -159,6 +174,7 @@ EXCLUDE = {
     ("inventario_materiali_table", "3.11"): PROJECT, ("inventario_materiali_table", "3.13"): PROJECT,
     ("inventario_materiali_table", "3.14"): PEOPLE, ("inventario_materiali_table", "301.301"): YESNO,
     ("tma_materiali_archeologici", "10.3"): PROJECT, ("tma_materiali_archeologici", "10.7"): PROJECT,
+    ("tma_materiali_archeologici", "10.5"): PROJECT,
     ("tma_materiali_archeologici", "10.15"): PROJECT,
     ("tomba_table", "7.8"): PROJECT, ("tomba_table", "701.701"): YESNO, ("tomba_table", "702.702"): YESNO,
     ("individui_table", "8.6"): PROJECT, ("individui_table", "801.801"): YESNO,
@@ -214,7 +230,7 @@ def build(rows, version):
     lists = collections.defaultdict(list)
     for r in rows:
         rid, table, sigla, term, desc, code, lang = r
-        lang = (lang or "").strip().lower()
+        lang = re.split("[_-]", (lang or "").strip().lower())[0]  # some sheets write en_US
         sigla, term, desc = (sigla or "").strip(), (term or "").strip(), (desc or "").strip()
         key = (table, (code or "").strip())
         if table not in SHEETS:
@@ -304,6 +320,60 @@ def build(rows, version):
     return modules, report, stats
 
 
+def list_order(code):
+    return [int(x) for x in code.split(".")]
+
+
+def published():
+    """The concepts of the modules as they are now in skos/, by path under BASE."""
+    out = {}
+    for f in sorted((REPO / "skos").glob("pyarchinit-*.ttl")):
+        g = Graph().parse(f, format="turtle")
+        for u in g.subjects(RDF.type, SKOS.Concept):
+            scheme = g.value(u, SKOS.inScheme)
+            table = str(g.value(scheme, DCTERMS.source)).split("), ", 1)[1].split(" ", 1)[0]
+            notation, source = g.value(u, SKOS.notation), g.value(u, DCTERMS.source)
+            row = {"concept": str(u)[len(BASE):], "table": table}
+            if notation is not None:
+                row["notation"] = str(notation)
+            row["labels"] = {o.language: str(o) for o in sorted(g.objects(u, SKOS.prefLabel), key=lambda o: o.language)}
+            defs = {o.language: str(o) for o in sorted(g.objects(u, SKOS.definition), key=lambda o: o.language)}
+            if defs:
+                row["definitions"] = defs
+            row["source"] = str(source)
+            out[row["concept"]] = row
+    return out
+
+
+def withdraw(modules, version):
+    """Keep every published concept the database no longer has. Returns the
+    register (what goes back to withdrawn.yaml) and the ones added now."""
+    f = REPO / WITHDRAWN
+    register = {w["concept"]: w for w in
+                ((yaml.safe_load(f.read_text(encoding="utf-8")) or {}).get("withdrawn") or [] if f.is_file() else [])}
+    live = {m["uri"][len(BASE):] + c["local"] for ms in modules.values() for m in ms for c in m["concepts"]}
+    new = []
+    for path, row in published().items():
+        if path not in live and path not in register:
+            register[path] = {**row, "withdrawn": version}
+            new.append(path)
+    register = {k: register[k] for k in sorted(
+        register, key=lambda k: (k.split("/")[0], list_order(k.split("/")[1]), k)) if k not in live}
+    for path, w in register.items():
+        target = w.get("replaced_by")
+        if target and target not in live:
+            raise SystemExit(f"{WITHDRAWN}: {path} is replaced by {target}, which is not a concept in use")
+        sheet, code, local = path.split("/")
+        m = next((x for x in modules[sheet] if x["code"] == code), None)
+        if m is None:
+            m = dict(table=w["table"], code=code, name=NAMES[(w["table"], code)], sheet_label=SHEETS[w["table"]][1],
+                     uri=f"{BASE}{sheet}/{code}/", concepts=[], list_desc={}, list_notes=[], inferred=False)
+            modules[sheet].append(m)
+            modules[sheet].sort(key=lambda x: list_order(x["code"]))
+        m.setdefault("withdrawn", []).append(dict(w, local=local))
+    return list(register.values()), new
+
+
 def source_text(m, version):
     return (f"pyArchInit {version}, thesaurus (pyarchinit_thesaurus_sigle), {m['table']} "
             f"{m['code']} «{m['name']}», database d'esempio resources/dbfiles/pyarchinit_db.sqlite")
@@ -338,6 +408,22 @@ def module_text(sheet, schemes, version) -> str:
             for lg, d in sorted(c["defs"].items()):
                 g.add((u, SKOS.definition, Literal(d, lang=lg)))
             g.add((u, DCTERMS.source, Literal(source_text(m, version))))
+        if not m["concepts"]:
+            g.add((s, OWL.deprecated, Literal(True)))
+        for w in m.get("withdrawn", ()):
+            u = URIRef(m["uri"] + w["local"])
+            g.add((u, RDF.type, SKOS.Concept))
+            g.add((u, SKOS.inScheme, s))
+            g.add((u, OWL.deprecated, Literal(True)))
+            if w.get("replaced_by"):
+                g.add((u, DCTERMS.isReplacedBy, URIRef(BASE + w["replaced_by"])))
+            if w.get("notation"):
+                g.add((u, SKOS.notation, Literal(w["notation"])))
+            for lg, t in w["labels"].items():
+                g.add((u, SKOS.prefLabel, Literal(t, lang=lg)))
+            for lg, d in (w.get("definitions") or {}).items():
+                g.add((u, SKOS.definition, Literal(d, lang=lg)))
+            g.add((u, DCTERMS.source, Literal(w["source"])))
     head = (f"# pyArchInit — {schemes[0]['sheet_label']}: le liste di base del thesaurus in SKOS.\n"
             f"# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit {version}); non modificare a mano:\n"
             f"# si rigenera dal database di pyArchInit.\n"
@@ -353,19 +439,23 @@ def card(sheet, m, version):
             "accetta comunque termini fuori vocabolario.")
     if m["inferred"]:
         note += " Il nome della lista è ricavato dai valori: da confermare con pyArchInit."
+    if not m["concepts"]:
+        note += " Lista ritirata: contiene valori del progetto; gli indirizzi pubblicati restano, deprecati."
+    langs = {lg for c in m["concepts"] + m.get("withdrawn", []) for lg in c["labels"]} - VERIFIED
     return {"scheme": {
         "id": f"pyarchinit-{sheet}-{m['code']}",
         "authority": "pyArchInit",
         "origin": "external",
         "version": version,
-        "lifecycle": "proposed",
-        "curators": ["@zalmoxes-laran"],
+        "lifecycle": "proposed" if m["concepts"] else "deprecated",
+        "curators": ["@zalmoxes-laran", "@enzococca"],
         "labels": {"it": f"pyArchInit — {m['sheet_label']}, {m['code']} {m['name']}",
                    "en": f"pyArchInit — {m['sheet_label']}, list {m['code']} «{m['name']}»"},
         "status": "resolvable",
         "uri": m["uri"],
         "license": LICENSE_ID,
         "attribution": ATTRIBUTION,
+        **({"unverified_languages": sorted(langs)} if langs else {}),
         "resolve": {"kind": "skos_file", "path": f"skos/pyarchinit-{sheet}.ttl"},
         "pyarchinit": {"nome_tabella": m["table"], "tipologia_sigla": m["code"]},
         "note": note,
@@ -404,13 +494,15 @@ def alignments(modules):
     return rows
 
 
-def report_text(modules, report, stats, version) -> str:
+def report_text(modules, report, stats, version, register) -> str:
     L = [f"# pyArchInit thesaurus → SKOS — rapporto ({version})", "",
          "Generato da `tools/pyarchinit_thesaurus_to_skos.py`. Dice che cosa è entrato, che cosa è rimasto fuori "
          "e quali voci lo strumento non ha potuto collegare fra le lingue, invece di inventare.", "",
          "## In numeri", "",
          f"- liste di base portate in SKOS: {stats['lists']}, in {len(modules)} moduli",
-         f"- concetti: {stats['concepts']}; collegati in più lingue dalla sigla: {stats['joined']}",
+         f"- concetti in uso: {stats['concepts']}; collegati in più lingue dalla sigla: {stats['joined']}",
+         f"- concetti ritirati, che restano nei file come deprecati: {len(register)}, "
+         f"di cui {sum(1 for w in register if w.get('replaced_by'))} con il rimando a quello che li sostituisce",
          f"- concetti con l'inglese e senza l'italiano: {stats['en_without_it']}",
          f"- sigle ambigue (la stessa sigla, nella stessa lista e lingua, per voci diverse): {stats['ambiguous_sigla']}",
          f"- descrizioni condivise da più voci di una lista, portate sulla lista e non sulle voci: {stats['shared_desc']}",
@@ -424,6 +516,11 @@ def report_text(modules, report, stats, version) -> str:
           "La sigla da sola non dice quale voce italiana corrisponde a quale voce inglese; "
           "ogni voce è un concetto a sé, nella sua lingua. Per collegarle serve pyArchInit.", ""]
     L += [f"- {x}" for x in report["ambiguous"]] or ["- nessuna"]
+    L += ["", "## Voci ritirate", "",
+          f"pyArchInit non le ha più; l'indirizzo resta, con `owl:deprecated true`. L'elenco è in `{WITHDRAWN}`.", ""]
+    for w in register:
+        label = w["labels"].get("it") or next(iter(w["labels"].values()))
+        L.append(f"- `{w['concept']}` «{label}» → " + (f"`{w['replaced_by']}`" if w.get("replaced_by") else "nessuna voce la sostituisce"))
     for k, title in (("collision", "Collisioni di IRI"), ("unnamed", "Liste senza nome nel dizionario"),
                      ("empty", "Righe senza termine o senza lingua"), ("synced", "Voci sincronizzate da altri tesauri"),
                      ("sheet", "Schede non previste")):
@@ -446,6 +543,7 @@ def main(argv=None):
         ap.error("give a database or --dsn")
     version = a.plugin_version or plugin_version(a.db)
     modules, report, stats = build(read_rows(a.db, a.dsn), version)
+    register, withdrawn_now = withdraw(modules, version)
 
     outputs = {}
     for sheet, schemes in modules.items():
@@ -459,7 +557,12 @@ def main(argv=None):
         "# Allineamenti delle liste US di pyArchInit ai moduli em-us-* nati dai loro termini.\n"
         "# GENERATO da tools/pyarchinit_thesaurus_to_skos.py; tutti proposed finché una persona non li verifica.\n"
         + yaml.safe_dump({"alignments": al}, allow_unicode=True, sort_keys=False, width=100))
-    outputs["sources/pyarchinit/REPORT.md"] = report_text(modules, report, stats, version)
+    outputs["sources/pyarchinit/REPORT.md"] = report_text(modules, report, stats, version, register)
+    outputs[WITHDRAWN] = (
+        "# Concetti pubblicati che pyArchInit non ha più: restano nei moduli con owl:deprecated true.\n"
+        "# tools/pyarchinit_thesaurus_to_skos.py aggiunge le voci; `replaced_by` lo scrive una persona\n"
+        "# (<scheda>/<lista>/<voce>) quando un'altra voce dice la stessa cosa.\n"
+        + yaml.safe_dump({"withdrawn": register}, allow_unicode=True, sort_keys=False, width=100))
 
     changed = [k for k, v in outputs.items() if not (REPO / k).is_file() or (REPO / k).read_text(encoding="utf-8") != v]
     stale = [str(p.relative_to(REPO)) for d in ("skos", "schemes") for p in (REPO / d).glob("pyarchinit-*")
@@ -473,7 +576,9 @@ def main(argv=None):
         (REPO / k).write_text(v, encoding="utf-8")
     for k in stale:
         print("stale (remove by hand):", k)
-    print(f"pyArchInit {version}: {stats['lists']} liste, {stats['concepts']} concetti, "
+    for k in withdrawn_now:
+        print(f"withdrawn now, see replaced_by in {WITHDRAWN}:", k)
+    print(f"pyArchInit {version}: {stats['lists']} liste, {stats['concepts']} concetti in uso, {len(register)} ritirati, "
           f"{len(modules)} moduli, {len(al)} allineamenti; {len(changed)} file scritti o cambiati")
     return 0
 
