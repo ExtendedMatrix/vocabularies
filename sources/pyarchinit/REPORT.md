@@ -1,11 +1,12 @@
-# pyArchInit thesaurus → SKOS — rapporto (5.33.4-alpha)
+# pyArchInit thesaurus → SKOS — rapporto (5.33.5-alpha)
 
 Generato da `tools/pyarchinit_thesaurus_to_skos.py`. Dice che cosa è entrato, che cosa è rimasto fuori e quali voci lo strumento non ha potuto collegare fra le lingue, invece di inventare.
 
 ## In numeri
 
-- liste di base portate in SKOS: 93, in 12 moduli
-- concetti: 790; collegati in più lingue dalla sigla: 785
+- liste di base portate in SKOS: 100, in 13 moduli
+- concetti in uso: 824; collegati in più lingue dalla sigla: 819
+- concetti ritirati, che restano nei file come deprecati: 176, di cui 162 con il rimando a quello che li sostituisce
 - concetti con l'inglese e senza l'italiano: 5
 - sigle ambigue (la stessa sigla, nella stessa lista e lingua, per voci diverse): 0
 - descrizioni condivise da più voci di una lista, portate sulla lista e non sulle voci: 222
@@ -50,382 +51,189 @@ La sigla da sola non dice quale voce italiana corrisponde a quale voce inglese; 
 
 - nessuna
 
+## Voci ritirate
+
+pyArchInit non le ha più; l'indirizzo resta, con `owl:deprecated true`. L'elenco è in `sources/pyarchinit/withdrawn.yaml`.
+
+- `campioni/4.1/oss-osso-animale` «Osso animale» → `campioni/4.1/oss`
+- `campioni/4.1/oss-osso-umano` «Osso umano» → `campioni/4.1/osu`
+- `documentazione/9.2/fot-fotogrammetria` «Fotogrammetria» → `documentazione/9.2/fot`
+- `documentazione/9.2/fot-fotogrammetria-da-drone` «Fotogrammetria da drone» → `documentazione/9.2/fod`
+- `fauna/13.1/ctx1` «Primary deposit» → nessuna voce la sostituisce
+- `fauna/13.1/ctx2` «Secondary deposit» → nessuna voce la sostituisce
+- `fauna/13.2/mth1` «Manual collection» → `fauna/13.2/manuale`
+- `fauna/13.2/mth2` «Sieving» → `fauna/13.2/setaccio`
+- `fauna/13.3/acc1` «Natural accumulation» → `fauna/13.3/naturale`
+- `fauna/13.3/acc2` «Anthropic accumulation» → `fauna/13.3/antropico`
+- `fauna/13.4/dep1` «Primary deposition» → `fauna/13.4/primaria`
+- `fauna/13.4/dep2` «Secondary deposition» → `fauna/13.4/secondaria`
+- `fauna/13.5/frg1` «Complete» → `fauna/13.5/integro`
+- `fauna/13.5/frg2` «Fragmented» → `fauna/13.5/frammentato`
+- `fauna/13.6/con1` «Good» → `fauna/13.6/buono`
+- `fauna/13.6/con2` «Poor» → `fauna/13.6/cattivo`
+- `fauna/13.7/rel1` «High reliability» → `fauna/13.7/alta`
+- `fauna/13.7/rel2` «Low reliability» → `fauna/13.7/bassa`
+- `fauna/13.8/cmb1` «Present» → `fauna/13.8/presenti`
+- `fauna/13.8/cmb2` «Absent» → `fauna/13.8/assenti`
+- `fauna/13.9/tcm1` «Carbonized» → `fauna/13.9/carbonizzazione`
+- `fauna/13.9/tcm2` «Calcined» → `fauna/13.9/calcinazione`
+- `fauna/13.10/anc1` «In connection» → `fauna/13.10/si`
+- `fauna/13.10/anc2` «Disarticulated» → `fauna/13.10/no`
+- `fauna/13.11/bt` «Bos taurus» → `fauna/13.11/bos-taurus`
+- `fauna/13.11/oa` «Ovis aries» → `fauna/13.11/ovis-aries`
+- `fauna/13.12/psi1` «Adult» → nessuna voce la sostituisce
+- `fauna/13.12/psi2` «Juvenile» → nessuna voce la sostituisce
+- `individui/8.1/rec-reclinato-all-indietro` «Reclinato all'indietro» → `individui/8.1/rei`
+- `individui/8.1/rec-reclinato-in-avanti` «Reclinato in avanti» → `individui/8.1/rec`
+- `individui/8.1/ruo-ruotato-a-destra` «Ruotato a destra» → `individui/8.1/ruo`
+- `individui/8.1/ruo-ruotato-a-sinistra` «Ruotato a sinistra» → `individui/8.1/rus`
+- `individui/8.2/dec-decubito-laterale-destro` «Decubito laterale destro» → `individui/8.2/dec`
+- `individui/8.2/dec-decubito-laterale-sinistro` «Decubito laterale sinistro» → `individui/8.2/dls`
+- `individui/8.4/fle-flessi-sul-bacino` «Flessi sul bacino» → `individui/8.4/fle`
+- `individui/8.4/fle-flessi-sul-torace` «Flessi sul torace» → `individui/8.4/flt`
+- `individui/8.4/inc-incrociati-sul-bacino` «Incrociati sul bacino» → `individui/8.4/inc`
+- `individui/8.4/inc-incrociati-sul-torace` «Incrociati sul torace» → `individui/8.4/ict`
+- `individui/8.5/dis-distesi-e-incrociati` «Distesi e incrociati» → `individui/8.5/dii`
+- `individui/8.5/dis-distesi-e-paralleli` «Distesi e paralleli» → `individui/8.5/dis`
+- `individui/8.5/fle-flessi-a-destra` «Flessi a destra» → `individui/8.5/fle`
+- `individui/8.5/fle-flessi-a-sinistra` «Flessi a sinistra» → `individui/8.5/fls`
+- `inventario-materiali/3.1/med` «Medioadriatica» → `inventario-materiali/3.2/med`
+- `inventario-materiali/3.1/sia` «Sigillata africana» → `inventario-materiali/3.2/tsa`
+- `inventario-materiali/3.7/ver-vernice-nera` «Vernice nera» → `inventario-materiali/3.7/ver`
+- `inventario-materiali/3.7/ver-vernice-rossa` «Vernice rossa» → `inventario-materiali/3.7/vro`
+- `inventario-materiali/3.8/par-parete-esterna` «Parete esterna» → `inventario-materiali/3.8/pae`
+- `inventario-materiali/3.8/par-parete-interna` «Parete interna» → `inventario-materiali/3.8/par`
+- `inventario-materiali/3.8/sup-superficie-esterna` «Superficie esterna» → `inventario-materiali/3.8/sue`
+- `inventario-materiali/3.8/sup-superficie-interna` «Superficie interna» → `inventario-materiali/3.8/sup`
+- `inventario-materiali/3.9/num-numero-di-esemplari` «Numero di esemplari» → `inventario-materiali/3.9/nes`
+- `inventario-materiali/3.9/num-numero-di-frammenti` «Numero di frammenti» → `inventario-materiali/3.9/num`
+- `inventario-materiali/3.9/num-numero-minimo-di-individui` «Numero minimo di individui» → `inventario-materiali/3.9/nmi`
+- `inventario-materiali/3.10/percentuale` «Percentuale» → `inventario-materiali/3.10/pct`
+- `lapidei/5.2/mar-marmo-bianco` «Marmo bianco» → `lapidei/5.2/mar`
+- `lapidei/5.2/mar-marmo-colorato` «Marmo colorato» → `lapidei/5.2/mac`
+- `pottery/11.8/bs` «Ingobbio nero» → `pottery/11.8/slb`
+- `pottery/11.8/ws` «Ingobbio bianco» → `pottery/11.8/slw`
+- `sito/1.1/sop` «Sondaggi preventivi» → `sito/1.1/son`
+- `sito/1.1/trp` «Trincee preventive» → `sito/1.1/tri`
+- `struttura/6.3/sa-struttura-abitativa` «Struttura abitativa» → `struttura/6.3/sa`
+- `struttura/6.3/sa-struttura-agricola` «Struttura Agricola» → `struttura/6.3/sag`
+- `struttura/6.6/cap` «Cappuccina» → `tomba/7.4/cap`
+- `struttura/6.6/cl-canale-libatorio` «Canale libatorio» → `struttura/6.6/cl`
+- `struttura/6.6/cl-cassa-laterizia` «Cassa laterizia» → `tomba/7.4/cas`
+- `struttura/6.6/tnt` «Taglio nuda terra» → `tomba/7.4/tnt`
+- `struttura/6.9/arc-architrave` «Architrave» → `struttura/6.9/acv`
+- `struttura/6.9/arc-arco` «Arco» → `struttura/6.9/arc`
+- `struttura/6.11/est-esterno` «Esterno» → `struttura/6.11/esn`
+- `struttura/6.11/nor-nord` «Nord» → `struttura/6.11/nor`
+- `struttura/6.11/nor-nord-est` «Nord-est» → `struttura/6.11/ne`
+- `struttura/6.11/nor-nord-ovest` «Nord-ovest» → `struttura/6.11/no`
+- `struttura/6.11/sud-sud-est` «Sud-est» → `struttura/6.11/se`
+- `struttura/6.11/sud-sud-ovest` «Sud-ovest» → `struttura/6.11/so`
+- `struttura/6.12/mal-malta-di-calce` «Malta di calce» → `struttura/6.12/mal`
+- `struttura/6.12/mal-malta-di-terra` «Malta di terra» → `struttura/6.12/mat`
+- `struttura/6.12/pie-pietra-sbozzata` «Pietra sbozzata» → `struttura/6.12/pie`
+- `struttura/6.12/pie-pietra-squadrata` «Pietra squadrata» → `struttura/6.12/psq`
+- `struttura/6.15/ret-rettangolare` «Rettangolare» → `struttura/6.15/rtg`
+- `struttura/6.15/ret-rettilineo` «Rettilineo» → `struttura/6.15/ret`
+- `tma/10.1/dep-deposito-di-scavo` «Deposito di scavo» → `tma/10.1/dep`
+- `tma/10.1/dep-deposito-universitario` «Deposito universitario» → `tma/10.1/dun`
+- `tma/10.1/mag-magazzino-comunale` «Magazzino comunale» → `tma/10.1/mag`
+- `tma/10.1/mag-magazzino-della-soprintendenza` «Magazzino della soprintendenza» → `tma/10.1/mso`
+- `tma/10.4/eta-eta-contemporanea` «Età contemporanea» → `tma/10.4/eco`
+- `tma/10.4/eta-eta-del-bronzo` «Età del Bronzo» → `tma/10.4/eta`
+- `tma/10.4/eta-eta-del-ferro` «Età del Ferro» → `tma/10.4/efe`
+- `tma/10.4/eta-eta-etrusca` «Età etrusca» → `tma/10.4/eet`
+- `tma/10.4/eta-eta-moderna` «Età moderna» → `tma/10.4/emo`
+- `tma/10.4/eta-eta-romana` «Età romana» → `tma/10.4/ero`
+- `tma/10.5/ass` «Assistenza archeologica» → nessuna voce la sostituisce
+- `tma/10.5/ric` «Ricognizione di superficie» → `tma/10.6/ric`
+- `tma/10.5/sag` «Saggio di verifica» → nessuna voce la sostituisce
+- `tma/10.5/sca-scavo-archeologico` «Scavo archeologico» → nessuna voce la sostituisce
+- `tma/10.5/sca-scavo-d-emergenza` «Scavo d'emergenza» → nessuna voce la sostituisce
+- `tma/10.9/fot-fotografia-d-insieme` «Fotografia d'insieme» → `tma/10.8/fin`
+- `tma/10.9/fot-fotografia-di-cantiere` «Fotografia di cantiere» → `tma/10.8/fca`
+- `tma/10.9/fot-fotografia-di-dettaglio` «Fotografia di dettaglio» → `tma/10.8/fde`
+- `tma/10.9/fot-fotografia-digitale` «Fotografia digitale» → `tma/10.8/fot`
+- `tma/10.9/fot-fotopiano` «Fotopiano» → `tma/10.8/fpi`
+- `tma/10.9/mac` «Macrofotografia» → `tma/10.8/mac`
+- `tma/10.11/cer-ceramica-da-fuoco` «Ceramica da fuoco» → `tma/10.11/cfu`
+- `tma/10.11/cer-ceramica-fine` «Ceramica fine» → `tma/10.11/cer`
+- `tma/10.11/cer-ceramica-grezza` «Ceramica grezza» → `tma/10.11/cgr`
+- `tma/10.11/cer-ceramica-invetriata` «Ceramica invetriata» → `tma/10.11/cin`
+- `tma/10.13/fra-frammento-di-ansa` «Frammento di ansa» → `tma/10.13/fan`
+- `tma/10.13/fra-frammento-di-coppo` «Frammento di coppo» → `tma/10.13/fco`
+- `tma/10.13/fra-frammento-di-fondo` «Frammento di fondo» → `tma/10.13/ffo`
+- `tma/10.13/fra-frammento-di-orlo` «Frammento di orlo» → `tma/10.13/for`
+- `tma/10.13/fra-frammento-di-parete` «Frammento di parete» → `tma/10.13/fra`
+- `tma/10.13/fra-frammento-di-tegola` «Frammento di tegola» → `tma/10.13/fte`
+- `tomba/7.3/las-lastra` «Lastra» → `tomba/7.3/las`
+- `tomba/7.3/las-lastre-litiche` «Lastre litiche» → `tomba/7.3/lli`
+- `us/2.3/acf-riempimento-argilloso-di-colore-scuro-con-carboni-frammenti-ceramici-e-frammenti-laterizi` «Riempimento argilloso di colore scuro con carboni, frammenti ceramici e frammenti laterizi» → `us/2.3/acf`
+- `us/2.3/acf-strato-argilloso-di-colore-scuro-con-carboni-frammenti-ceramici-e-frammenti-laterizi` «Strato argilloso di colore scuro con carboni, frammenti ceramici e frammenti laterizi» → `us/2.3/sacf`
+- `us/2.3/ass` «Assito di legno» → `us/2.4/ass`
+- `us/2.3/blo` «Blocco di malta» → `us/2.4/blo`
+- `us/2.3/cav` «Cavi» → `us/2.4/cav`
+- `us/2.3/elc` «Elemento in cemento» → `us/2.4/elc`
+- `us/2.3/mat` «Materiali eterogenei» → `us/2.4/mat`
+- `us/2.3/reb` «Reperto in bronzo» → nessuna voce la sostituisce
+- `us/2.3/rec` «Reperto ceramico» → `inventario-materiali/3.1/rc`
+- `us/2.3/rel` «Reperto litico» → nessuna voce la sostituisce
+- `us/2.3/reo-reperto-in-osso` «Reperto in osso» → nessuna voce la sostituisce
+- `us/2.3/reo-reperto-osteologico` «Reperto osteologico» → nessuna voce la sostituisce
+- `us/2.3/rep` «Reperto generico» → nessuna voce la sostituisce
+- `us/2.3/reu` «Reperto osteologico umano» → nessuna voce la sostituisce
+- `us/2.3/rie` «Riempimento» → `us/2.3/ri`
+- `us/2.3/sm` «Struttura in muratura» → `us/2.4/sm`
+- `us/2.3/spc-strato-di-pietre-e-ciottoli` «Strato di pietre e ciottoli» → `us/2.3/spc`
+- `us/2.3/spc-strato-di-pietre-e-frammenti-ceramici` «Strato di pietre e frammenti ceramici» → `us/2.3/spfc`
+- `us/2.3/ssc-strato-di-sabbia-concotta` «Strato di sabbia concotta» → `us/2.3/ssc`
+- `us/2.3/ssc-strato-di-sabbia-e-calce` «Strato di sabbia e calce» → `us/2.3/ssk`
+- `us/2.3/ssc-strato-di-sabbia-e-carbone` «Strato di sabbia e carbone» → `us/2.3/ssca`
+- `us/2.3/sta-strato-di-argilla` «Strato di argilla» → `us/2.3/sa`
+- `us/2.3/sta-strato-di-asfalto` «Strato di asfalto» → `us/2.3/saf`
+- `us/2.3/stc-strato-di-carbone` «Strato di carbone» → `us/2.3/scar`
+- `us/2.3/stc-strato-di-cenere` «Strato di cenere» → `us/2.3/sce`
+- `us/2.3/stc-strato-di-ciottoli` «Strato di ciottoli» → `us/2.3/sc`
+- `us/2.3/stc-strato-di-terra-e-carbone` «Strato di terra e carbone» → `us/2.3/stc`
+- `us/2.3/stc-strato-di-terreno-concottato` «Strato di terreno concottato» → `us/2.3/stco`
+- `us/2.3/stl-strato-di-laterizi` «Strato di laterizi» → `us/2.3/sla`
+- `us/2.3/stl-strato-di-terra-e-laterizi` «Strato di terra e laterizi» → `us/2.3/stl`
+- `us/2.3/stm-strato-di-macerie` «Strato di macerie» → `us/2.4/stm`
+- `us/2.3/stm-strato-di-malta` «Strato di malta» → `us/2.3/sma`
+- `us/2.3/stm-strato-di-terra-e-malta` «Strato di terra e malta» → `us/2.3/stma`
+- `us/2.3/stp-strato-di-pietra` «Strato di pietra» → `us/2.3/spi`
+- `us/2.3/stp-strato-di-pietrisco` «Strato di pietrisco» → `us/2.3/stp`
+- `us/2.3/stp-strato-di-porfido` «Strato di porfido» → `us/2.3/spo`
+- `us/2.3/stp-strato-di-terra-e-pietre` «Strato di terra e pietre» → `us/2.3/stpi`
+- `us/2.3/str` «Struttura in muratura» → `us/2.4/sm`
+- `us/2.3/sts` «Strato di sabbia» → `us/2.3/ss`
+- `us/2.3/stt` «Strato di terra» → `us/2.3/st`
+- `us/2.3/tag` «Taglio» → `us/2.3/ta`
+- `us/2.4/cr` «Strato di crollo» → `us/2.3/cro`
+- `us/2.12/buo` «Buono» → `us/2.12/cb`
+- `us/2.12/ott` «Ottimo» → `us/2.12/co`
+- `us/2.12/sca` «Scarso» → `us/2.12/cs`
+- `us/2.13/cma-malacofauna` «Malacofauna» → `us/2.13/mlf`
+- `us/2.13/cma-malta` «Malta» → `us/2.13/cma`
+- `us/2.14/car-carboni` «Carboni» → `us/2.14/crb`
+- `us/2.14/car-grumi-di-carbone` «Grumi di carbone» → `us/2.14/car`
+- `us/2.14/leg-frammenti-di-legno` «Frammenti di legno» → `us/2.14/leg`
+- `us/2.14/leg-legno` «Legno» → `us/2.14/lgn`
+- `us/2.14/man` «Grumi di manganese» → `us/2.15/man`
+- `us/2.15/cer-ceramica` «Ceramica» → `us/2.15/crm`
+- `us/2.15/cer-frammenti-ceramici` «Frammenti ceramici» → `us/2.15/cer`
+- `us/2.15/int-frammenti-di-intonaco` «Frammenti di intonaco» → `us/2.15/int`
+- `us/2.15/int-intonaco` «Intonaco» → `us/2.15/itn`
+- `us/2.15/lat-frammenti-laterizi` «Frammenti laterizi» → `us/2.15/fla`
+- `us/2.15/lat-laterizi` «Laterizi» → `us/2.15/lat`
+- `us/2.15/ma` «Malta» → `us/2.15/mal`
+- `us/2.15/mal-grumi-di-malta` «Grumi di malta» → `us/2.15/gma`
+- `us/2.15/mal-malta` «Malta» → `us/2.15/mal`
+- `us/201.201/ros-rosato` «Rosato» → `us/201.201/rsa`
+- `us/201.201/ros-rosso` «Rosso» → `us/201.201/ros`
+
 ## Schede non previste
 
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.1: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.2: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.3: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.4: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.5: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.6: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
-- ut_table 12.7: scheda non prevista
 - cantiere_personale_table 14.1: scheda non prevista
 - cantiere_personale_table 14.1: scheda non prevista
 - cantiere_personale_table 14.1: scheda non prevista

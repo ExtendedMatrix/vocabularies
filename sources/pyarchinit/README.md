@@ -26,8 +26,19 @@ with the sigla in lower case and without accents. It does not depend on the
 language nor on `id_thesaurus_sigle`, which changes from one database to
 another.
 
-**How the languages are joined.** Inside a list, the sigla joins the Italian,
-English and German entries of the same term. Where one sigla names two
+**Withdrawn concepts.** A published IRI never disappears. When pyArchInit drops
+or moves an entry, the tool adds it to `withdrawn.yaml` here and keeps it in its
+module with `owl:deprecated true`; `replaced_by` in that file is written by a
+person and becomes `dct:isReplacedBy`. A list with no entry left stays as well,
+with `lifecycle: deprecated`.
+
+**Unverified languages.** The labels outside the Italian are pyArchInit's and no
+native speaker has read them yet: every card lists them in
+`unverified_languages`. When one has been reviewed, add it to `VERIFIED` in the
+tool.
+
+**How the languages are joined.** Inside a list, the sigla joins the entries of
+the same term in every language. Where one sigla names two
 different terms in the same language, nobody can say which Italian term an
 English one translates: each term becomes a concept of its own, in its own
 language (IRI `<sigla>-<term>`), and the case is listed in `REPORT.md`. Only

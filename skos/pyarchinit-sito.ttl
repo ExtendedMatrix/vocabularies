@@ -1,5 +1,5 @@
 # pyArchInit — Scheda Sito: le liste di base del thesaurus in SKOS.
-# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit 5.33.4-alpha); non modificare a mano:
+# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit 5.33.5-alpha); non modificare a mano:
 # si rigenera dal database di pyArchInit.
 # Termini: pyArchInit, di Enzo Cocca e dei contributori, licenza GPL-2.0-or-later (vedi LICENSING.md).
 # Origin: external. I termini sono come pyArchInit li scrive; nessuna traduzione aggiunta.
@@ -8,9 +8,26 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix p1_1: <https://w3id.org/extendedmatrix/vocab/pyarchinit/sito/1.1/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+p1_1:sop a skos:Concept ;
+    dct:isReplacedBy p1_1:son ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p1_1: ;
+    skos:notation "Sop" ;
+    skos:prefLabel "Sondaggi preventivi"@it .
+
+p1_1:trp a skos:Concept ;
+    dct:isReplacedBy p1_1:tri ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p1_1: ;
+    skos:notation "Trp" ;
+    skos:prefLabel "Trincee preventive"@it .
 
 p1_1:car a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p1_1: ;
     skos:notation "Car" ;
     skos:prefLabel "حفر لُبّي (عينات أسطوانية)"@ar,
@@ -27,7 +44,7 @@ p1_1:car a skos:Concept ;
     skos:topConceptOf p1_1: .
 
 p1_1:cdo a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p1_1: ;
     skos:notation "Cdo" ;
     skos:prefLabel "مراقبة أثرية أثناء الأشغال"@ar,
@@ -44,7 +61,7 @@ p1_1:cdo a skos:Concept ;
     skos:topConceptOf p1_1: .
 
 p1_1:cpa a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p1_1: ;
     skos:notation "CPA" ;
     skos:prefLabel "خريطة الإمكانات الأثرية"@ar,
@@ -61,7 +78,7 @@ p1_1:cpa a skos:Concept ;
     skos:topConceptOf p1_1: .
 
 p1_1:ipr a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p1_1: ;
     skos:notation "Ipr" ;
     skos:prefLabel "تحقيق في علم الآثار الوقائي"@ar,
@@ -78,7 +95,7 @@ p1_1:ipr a skos:Concept ;
     skos:topConceptOf p1_1: .
 
 p1_1:res a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p1_1: ;
     skos:notation "Res" ;
     skos:prefLabel "ترميم"@ar,
@@ -94,25 +111,8 @@ p1_1:res a skos:Concept ;
         "Restaurare"@ro ;
     skos:topConceptOf p1_1: .
 
-p1_1:son a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:inScheme p1_1: ;
-    skos:notation "Son" ;
-    skos:prefLabel "مجس استباقي"@ar,
-        "Sondeig preventiu"@ca,
-        "Präventive Sondage"@de,
-        "Προληπτική δοκιμαστική τομή"@el,
-        "Evaluation test pit"@en,
-        "Sondeo preventivo"@es,
-        "Sondage de diagnostic"@fr,
-        "Sondaggio preventivo"@it,
-        "Sondaż rozpoznawczy"@pl,
-        "Sondagem preventiva"@pt,
-        "Sondaj preventiv"@ro ;
-    skos:topConceptOf p1_1: .
-
 p1_1:sst a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p1_1: ;
     skos:notation "Sst" ;
     skos:prefLabel "حفر طبقي"@ar,
@@ -128,25 +128,8 @@ p1_1:sst a skos:Concept ;
         "Săpătură stratigrafică"@ro ;
     skos:topConceptOf p1_1: .
 
-p1_1:tri a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:inScheme p1_1: ;
-    skos:notation "Tri" ;
-    skos:prefLabel "خندق استباقي"@ar,
-        "Rasa preventiva"@ca,
-        "Präventiver Suchschnitt"@de,
-        "Δοκιμαστική τάφρος"@el,
-        "Evaluation trench"@en,
-        "Zanja preventiva"@es,
-        "Tranchée de diagnostic"@fr,
-        "Trincea preventiva"@it,
-        "Rów sondażowy"@pl,
-        "Vala preventiva"@pt,
-        "Tranșee preventivă"@ro ;
-    skos:topConceptOf p1_1: .
-
 p1_1:vpa a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p1_1: ;
     skos:notation "VPA" ;
     skos:prefLabel "التحقق المسبق من الأهمية الأثرية"@ar,
@@ -162,11 +145,45 @@ p1_1:vpa a skos:Concept ;
         "Evaluare preventivă a interesului arheologic"@ro ;
     skos:topConceptOf p1_1: .
 
+p1_1:son a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p1_1: ;
+    skos:notation "Son" ;
+    skos:prefLabel "مجس استباقي"@ar,
+        "Sondeig preventiu"@ca,
+        "Präventive Sondage"@de,
+        "Προληπτική δοκιμαστική τομή"@el,
+        "Evaluation test pit"@en,
+        "Sondeo preventivo"@es,
+        "Sondage de diagnostic"@fr,
+        "Sondaggio preventivo"@it,
+        "Sondaż rozpoznawczy"@pl,
+        "Sondagem preventiva"@pt,
+        "Sondaj preventiv"@ro ;
+    skos:topConceptOf p1_1: .
+
+p1_1:tri a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p1_1: ;
+    skos:notation "Tri" ;
+    skos:prefLabel "خندق استباقي"@ar,
+        "Rasa preventiva"@ca,
+        "Präventiver Suchschnitt"@de,
+        "Δοκιμαστική τάφρος"@el,
+        "Evaluation trench"@en,
+        "Zanja preventiva"@es,
+        "Tranchée de diagnostic"@fr,
+        "Trincea preventiva"@it,
+        "Rów sondażowy"@pl,
+        "Vala preventiva"@pt,
+        "Tranșee preventivă"@ro ;
+    skos:topConceptOf p1_1: .
+
 p1_1: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.33.4-alpha" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
     skos:hasTopConcept p1_1:car,
         p1_1:cdo,
         p1_1:cpa,

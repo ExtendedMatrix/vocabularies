@@ -1,5 +1,5 @@
 # pyArchInit — Scheda Struttura: le liste di base del thesaurus in SKOS.
-# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit 5.33.4-alpha); non modificare a mano:
+# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit 5.33.5-alpha); non modificare a mano:
 # si rigenera dal database di pyArchInit.
 # Termini: pyArchInit, di Enzo Cocca e dei contributori, licenza GPL-2.0-or-later (vedi LICENSING.md).
 # Origin: external. I termini sono come pyArchInit li scrive; nessuna traduzione aggiunta.
@@ -22,9 +22,185 @@
 @prefix p6_8: <https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.8/> .
 @prefix p6_9: <https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.9/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+p6_11:est-esterno a skos:Concept ;
+    dct:isReplacedBy p6_11:esn ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Prospetto — Esterno"@it ;
+    skos:inScheme p6_11: ;
+    skos:notation "EST" ;
+    skos:prefLabel "Esterno"@it .
+
+p6_11:nor-nord a skos:Concept ;
+    dct:isReplacedBy p6_11:nor ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Prospetto — Nord"@it ;
+    skos:inScheme p6_11: ;
+    skos:notation "NOR" ;
+    skos:prefLabel "Nord"@it .
+
+p6_11:nor-nord-est a skos:Concept ;
+    dct:isReplacedBy p6_11:ne ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Prospetto — Nord-est"@it ;
+    skos:inScheme p6_11: ;
+    skos:notation "NOR" ;
+    skos:prefLabel "Nord-est"@it .
+
+p6_11:nor-nord-ovest a skos:Concept ;
+    dct:isReplacedBy p6_11:no ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Prospetto — Nord-ovest"@it ;
+    skos:inScheme p6_11: ;
+    skos:notation "NOR" ;
+    skos:prefLabel "Nord-ovest"@it .
+
+p6_11:sud-sud-est a skos:Concept ;
+    dct:isReplacedBy p6_11:se ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Prospetto — Sud-est"@it ;
+    skos:inScheme p6_11: ;
+    skos:notation "SUD" ;
+    skos:prefLabel "Sud-est"@it .
+
+p6_11:sud-sud-ovest a skos:Concept ;
+    dct:isReplacedBy p6_11:so ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Prospetto — Sud-ovest"@it ;
+    skos:inScheme p6_11: ;
+    skos:notation "SUD" ;
+    skos:prefLabel "Sud-ovest"@it .
+
+p6_12:mal-malta-di-calce a skos:Concept ;
+    dct:isReplacedBy p6_12:mal ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Elemento costitutivo — Malta di calce"@it ;
+    skos:inScheme p6_12: ;
+    skos:notation "MAL" ;
+    skos:prefLabel "Malta di calce"@it .
+
+p6_12:mal-malta-di-terra a skos:Concept ;
+    dct:isReplacedBy p6_12:mat ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Elemento costitutivo — Malta di terra"@it ;
+    skos:inScheme p6_12: ;
+    skos:notation "MAL" ;
+    skos:prefLabel "Malta di terra"@it .
+
+p6_12:pie-pietra-sbozzata a skos:Concept ;
+    dct:isReplacedBy p6_12:pie ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Elemento costitutivo — Pietra sbozzata"@it ;
+    skos:inScheme p6_12: ;
+    skos:notation "PIE" ;
+    skos:prefLabel "Pietra sbozzata"@it .
+
+p6_12:pie-pietra-squadrata a skos:Concept ;
+    dct:isReplacedBy p6_12:psq ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Elemento costitutivo — Pietra squadrata"@it ;
+    skos:inScheme p6_12: ;
+    skos:notation "PIE" ;
+    skos:prefLabel "Pietra squadrata"@it .
+
+p6_15:ret-rettangolare a skos:Concept ;
+    dct:isReplacedBy p6_15:rtg ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.15 «Sviluppo planimetrico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Sviluppo planimetrico — Rettangolare"@it ;
+    skos:inScheme p6_15: ;
+    skos:notation "RET" ;
+    skos:prefLabel "Rettangolare"@it .
+
+p6_15:ret-rettilineo a skos:Concept ;
+    dct:isReplacedBy p6_15:ret ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.15 «Sviluppo planimetrico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Sviluppo planimetrico — Rettilineo"@it ;
+    skos:inScheme p6_15: ;
+    skos:notation "RET" ;
+    skos:prefLabel "Rettilineo"@it .
+
+p6_3:sa-struttura-abitativa a skos:Concept ;
+    dct:isReplacedBy p6_3:sa ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p6_3: ;
+    skos:notation "SA" ;
+    skos:prefLabel "Struttura abitativa"@it .
+
+p6_3:sa-struttura-agricola a skos:Concept ;
+    dct:isReplacedBy p6_3:sag ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "La sigla SA indica una struttura agricola"@it ;
+    skos:inScheme p6_3: ;
+    skos:notation "SA" ;
+    skos:prefLabel "Struttura Agricola"@it .
+
+p6_6:cap a skos:Concept ;
+    dct:isReplacedBy <https://w3id.org/extendedmatrix/vocab/pyarchinit/tomba/7.4/cap> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p6_6: ;
+    skos:notation "CAP" ;
+    skos:prefLabel "Cappuccina"@it .
+
+p6_6:cl-canale-libatorio a skos:Concept ;
+    dct:isReplacedBy p6_6:cl ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p6_6: ;
+    skos:notation "CL" ;
+    skos:prefLabel "Canale libatorio"@it .
+
+p6_6:cl-cassa-laterizia a skos:Concept ;
+    dct:isReplacedBy <https://w3id.org/extendedmatrix/vocab/pyarchinit/tomba/7.4/cas> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p6_6: ;
+    skos:notation "CL" ;
+    skos:prefLabel "Cassa laterizia"@it .
+
+p6_6:tnt a skos:Concept ;
+    dct:isReplacedBy <https://w3id.org/extendedmatrix/vocab/pyarchinit/tomba/7.4/tnt> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p6_6: ;
+    skos:notation "TNT" ;
+    skos:prefLabel "Taglio nuda terra"@it .
+
+p6_9:arc-architrave a skos:Concept ;
+    dct:isReplacedBy p6_9:acv ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Elementi architettonici — Architrave"@it ;
+    skos:inScheme p6_9: ;
+    skos:notation "ARC" ;
+    skos:prefLabel "Architrave"@it .
+
+p6_9:arc-arco a skos:Concept ;
+    dct:isReplacedBy p6_9:arc ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Elementi architettonici — Arco"@it ;
+    skos:inScheme p6_9: ;
+    skos:notation "ARC" ;
+    skos:prefLabel "Arco"@it .
 
 p6_1:abs a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_1: ;
     skos:notation "ABS" ;
     skos:prefLabel "حنية"@ar,
@@ -41,7 +217,7 @@ p6_1:abs a skos:Concept ;
     skos:topConceptOf p6_1: .
 
 p6_1:can a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_1: ;
     skos:notation "CAN" ;
     skos:prefLabel "قناة صرف صحي"@ar,
@@ -58,7 +234,7 @@ p6_1:can a skos:Concept ;
     skos:topConceptOf p6_1: .
 
 p6_1:ed a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_1: ;
     skos:notation "ED" ;
     skos:prefLabel "مبنى"@ar,
@@ -75,7 +251,7 @@ p6_1:ed a skos:Concept ;
     skos:topConceptOf p6_1: .
 
 p6_1:fdg a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_1: ;
     skos:notation "FDG" ;
     skos:prefLabel "حفرة تخزين الحبوب"@ar,
@@ -92,7 +268,7 @@ p6_1:fdg a skos:Concept ;
     skos:topConceptOf p6_1: .
 
 p6_1:fod a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "واجهة تكسية"@ar,
         "Parament de folre"@ca,
         "Verblendmauerwerk"@de,
@@ -120,7 +296,7 @@ p6_1:fod a skos:Concept ;
     skos:topConceptOf p6_1: .
 
 p6_1:fog a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "مجرى صرف صحي"@ar,
         "Conducció de clavegueram"@ca,
         "Abwasserleitung"@de,
@@ -147,7 +323,7 @@ p6_1:fog a skos:Concept ;
     skos:topConceptOf p6_1: .
 
 p6_1:mur a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_1: ;
     skos:notation "MUR" ;
     skos:prefLabel "جدار"@ar,
@@ -164,7 +340,7 @@ p6_1:mur a skos:Concept ;
     skos:topConceptOf p6_1: .
 
 p6_1:pav a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_1: ;
     skos:notation "PAV" ;
     skos:prefLabel "أرضية"@ar,
@@ -181,7 +357,7 @@ p6_1:pav a skos:Concept ;
     skos:topConceptOf p6_1: .
 
 p6_1:pil a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_1: ;
     skos:notation "PIL" ;
     skos:prefLabel "دعامة"@ar,
@@ -198,7 +374,7 @@ p6_1:pil a skos:Concept ;
     skos:topConceptOf p6_1: .
 
 p6_1:sca a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_1: ;
     skos:notation "SCA" ;
     skos:prefLabel "درج"@ar,
@@ -215,7 +391,7 @@ p6_1:sca a skos:Concept ;
     skos:topConceptOf p6_1: .
 
 p6_1:tb a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_1: ;
     skos:notation "TB" ;
     skos:prefLabel "قبر"@ar,
@@ -232,7 +408,7 @@ p6_1:tb a skos:Concept ;
     skos:topConceptOf p6_1: .
 
 p6_1:vas a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_1: ;
     skos:notation "VAS" ;
     skos:prefLabel "حوض"@ar,
@@ -249,7 +425,7 @@ p6_1:vas a skos:Concept ;
     skos:topConceptOf p6_1: .
 
 p6_10:att a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.10 «Fattori agenti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.10 «Fattori agenti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "عوامل التلف — نشاط بشري"@ar,
         "Factors de degradació — Activitat antròpica"@ca,
         "Verfallsfaktoren — Menschliche Aktivität"@de,
@@ -277,7 +453,7 @@ p6_10:att a skos:Concept ;
     skos:topConceptOf p6_10: .
 
 p6_10:cro a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.10 «Fattori agenti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.10 «Fattori agenti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "عوامل التلف — انهيار"@ar,
         "Factors de degradació — Enderroc"@ca,
         "Verfallsfaktoren — Einsturz"@de,
@@ -305,7 +481,7 @@ p6_10:cro a skos:Concept ;
     skos:topConceptOf p6_10: .
 
 p6_10:dil a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.10 «Fattori agenti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.10 «Fattori agenti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "عوامل التلف — انجراف بالمياه"@ar,
         "Factors de degradació — Rentat superficial"@ca,
         "Verfallsfaktoren — Auswaschung"@de,
@@ -333,7 +509,7 @@ p6_10:dil a skos:Concept ;
     skos:topConceptOf p6_10: .
 
 p6_10:esc a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.10 «Fattori agenti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.10 «Fattori agenti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "عوامل التلف — تفاوت حراري"@ar,
         "Factors de degradació — Oscil·lació tèrmica"@ca,
         "Verfallsfaktoren — Temperaturschwankung"@de,
@@ -361,7 +537,7 @@ p6_10:esc a skos:Concept ;
     skos:topConceptOf p6_10: .
 
 p6_10:gel a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.10 «Fattori agenti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.10 «Fattori agenti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "عوامل التلف — صقيع"@ar,
         "Factors de degradació — Glaçada"@ca,
         "Verfallsfaktoren — Frost"@de,
@@ -389,7 +565,7 @@ p6_10:gel a skos:Concept ;
     skos:topConceptOf p6_10: .
 
 p6_10:rad a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.10 «Fattori agenti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.10 «Fattori agenti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "عوامل التلف — جذور"@ar,
         "Factors de degradació — Arrels"@ca,
         "Verfallsfaktoren — Wurzeln"@de,
@@ -417,7 +593,7 @@ p6_10:rad a skos:Concept ;
     skos:topConceptOf p6_10: .
 
 p6_10:sal a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.10 «Fattori agenti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.10 «Fattori agenti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "عوامل التلف — تملح"@ar,
         "Factors de degradació — Salinització"@ca,
         "Verfallsfaktoren — Versalzung"@de,
@@ -445,7 +621,7 @@ p6_10:sal a skos:Concept ;
     skos:topConceptOf p6_10: .
 
 p6_10:spo a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.10 «Fattori agenti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.10 «Fattori agenti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "عوامل التلف — نهب مواد البناء"@ar,
         "Factors de degradació — Espoli"@ca,
         "Verfallsfaktoren — Ausraubung"@de,
@@ -473,7 +649,7 @@ p6_10:spo a skos:Concept ;
     skos:topConceptOf p6_10: .
 
 p6_10:umi a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.10 «Fattori agenti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.10 «Fattori agenti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "عوامل التلف — رطوبة صاعدة"@ar,
         "Factors de degradació — Humitat per capil·laritat"@ca,
         "Verfallsfaktoren — Aufsteigende Feuchtigkeit"@de,
@@ -501,7 +677,7 @@ p6_10:umi a skos:Concept ;
     skos:topConceptOf p6_10: .
 
 p6_10:veg a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.10 «Fattori agenti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.10 «Fattori agenti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "عوامل التلف — نباتات ضارة"@ar,
         "Factors de degradació — Vegetació invasora"@ca,
         "Verfallsfaktoren — Wildwuchs"@de,
@@ -528,26 +704,8 @@ p6_10:veg a skos:Concept ;
         "Vegetație invazivă"@ro ;
     skos:topConceptOf p6_10: .
 
-p6_11:esn a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Prospetto — Esterno"@it ;
-    skos:inScheme p6_11: ;
-    skos:notation "ESN" ;
-    skos:prefLabel "خارجي"@ar,
-        "Exterior"@ca,
-        "Außen"@de,
-        "Εξωτερικά"@el,
-        "External"@en,
-        "Exterior"@es,
-        "Extérieur"@fr,
-        "Esterno"@it,
-        "Zewnętrzny"@pl,
-        "Exterior"@pt,
-        "Exterior"@ro ;
-    skos:topConceptOf p6_11: .
-
 p6_11:est a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "واجهة — شرق"@ar,
         "Alçat — Est"@ca,
         "Ansicht — Ost"@de,
@@ -575,7 +733,7 @@ p6_11:est a skos:Concept ;
     skos:topConceptOf p6_11: .
 
 p6_11:int a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "واجهة — داخلي"@ar,
         "Alçat — Interior"@ca,
         "Ansicht — Innen"@de,
@@ -602,72 +760,8 @@ p6_11:int a skos:Concept ;
         "Interior"@ro ;
     skos:topConceptOf p6_11: .
 
-p6_11:ne a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Prospetto — Nord-est"@it ;
-    skos:inScheme p6_11: ;
-    skos:notation "NE" ;
-    skos:prefLabel "شمال شرق"@ar,
-        "Nord-est"@ca,
-        "Nordost"@de,
-        "Βορειοανατολικά"@el,
-        "North-east"@en,
-        "Noreste"@es,
-        "Nord-est"@fr,
-        "Nord-est"@it,
-        "Północny wschód"@pl,
-        "Nordeste"@pt,
-        "Nord-est"@ro ;
-    skos:topConceptOf p6_11: .
-
-p6_11:no a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Prospetto — Nord-ovest"@it ;
-    skos:inScheme p6_11: ;
-    skos:notation "NO" ;
-    skos:prefLabel "شمال غرب"@ar,
-        "Nord-oest"@ca,
-        "Nordwest"@de,
-        "Βορειοδυτικά"@el,
-        "North-west"@en,
-        "Noroeste"@es,
-        "Nord-ouest"@fr,
-        "Nord-ovest"@it,
-        "Północny zachód"@pl,
-        "Noroeste"@pt,
-        "Nord-vest"@ro ;
-    skos:topConceptOf p6_11: .
-
-p6_11:nor a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "واجهة — شمال"@ar,
-        "Alçat — Nord"@ca,
-        "Ansicht — Nord"@de,
-        "Όψη — Βόρεια"@el,
-        "Elevation — North"@en,
-        "Alzado — Norte"@es,
-        "Élévation — Nord"@fr,
-        "Prospetto — Nord"@it,
-        "Elewacja — Północ"@pl,
-        "Alçado — Norte"@pt,
-        "Elevație — Nord"@ro ;
-    skos:inScheme p6_11: ;
-    skos:notation "NOR" ;
-    skos:prefLabel "شمال"@ar,
-        "Nord"@ca,
-        "Nord"@de,
-        "Βόρεια"@el,
-        "North"@en,
-        "Norte"@es,
-        "Nord"@fr,
-        "Nord"@it,
-        "Północ"@pl,
-        "Norte"@pt,
-        "Nord"@ro ;
-    skos:topConceptOf p6_11: .
-
 p6_11:ove a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "واجهة — غرب"@ar,
         "Alçat — Oest"@ca,
         "Ansicht — West"@de,
@@ -694,44 +788,8 @@ p6_11:ove a skos:Concept ;
         "Vest"@ro ;
     skos:topConceptOf p6_11: .
 
-p6_11:se a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Prospetto — Sud-est"@it ;
-    skos:inScheme p6_11: ;
-    skos:notation "SE" ;
-    skos:prefLabel "جنوب شرق"@ar,
-        "Sud-est"@ca,
-        "Südost"@de,
-        "Νοτιοανατολικά"@el,
-        "South-east"@en,
-        "Sureste"@es,
-        "Sud-est"@fr,
-        "Sud-est"@it,
-        "Południowy wschód"@pl,
-        "Sudeste"@pt,
-        "Sud-est"@ro ;
-    skos:topConceptOf p6_11: .
-
-p6_11:so a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Prospetto — Sud-ovest"@it ;
-    skos:inScheme p6_11: ;
-    skos:notation "SO" ;
-    skos:prefLabel "جنوب غرب"@ar,
-        "Sud-oest"@ca,
-        "Südwest"@de,
-        "Νοτιοδυτικά"@el,
-        "South-west"@en,
-        "Suroeste"@es,
-        "Sud-ouest"@fr,
-        "Sud-ovest"@it,
-        "Południowy zachód"@pl,
-        "Sudoeste"@pt,
-        "Sud-vest"@ro ;
-    skos:topConceptOf p6_11: .
-
 p6_11:sud a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "واجهة — جنوب"@ar,
         "Alçat — Sud"@ca,
         "Ansicht — Süd"@de,
@@ -759,7 +817,7 @@ p6_11:sud a skos:Concept ;
     skos:topConceptOf p6_11: .
 
 p6_12:cio a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "العنصر المكوِّن — حصاة"@ar,
         "Element constitutiu — Còdol"@ca,
         "Baustoff — Geröll"@de,
@@ -787,7 +845,7 @@ p6_12:cio a skos:Concept ;
     skos:topConceptOf p6_12: .
 
 p6_12:coc a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "العنصر المكوِّن — ملاط بكسر الفخار (كوتشوبيستو)"@ar,
         "Element constitutiu — Opus signinum"@ca,
         "Baustoff — Ziegelsplittmörtel"@de,
@@ -815,7 +873,7 @@ p6_12:coc a skos:Concept ;
     skos:topConceptOf p6_12: .
 
 p6_12:cop a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "العنصر المكوِّن — قرميد مقوس"@ar,
         "Element constitutiu — Teula corba"@ca,
         "Baustoff — Hohlziegel"@de,
@@ -843,7 +901,7 @@ p6_12:cop a skos:Concept ;
     skos:topConceptOf p6_12: .
 
 p6_12:int a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "العنصر المكوِّن — لياسة"@ar,
         "Element constitutiu — Arrebossat"@ca,
         "Baustoff — Putz"@de,
@@ -871,7 +929,7 @@ p6_12:int a skos:Concept ;
     skos:topConceptOf p6_12: .
 
 p6_12:lat a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "العنصر المكوِّن — آجر"@ar,
         "Element constitutiu — Material latericià"@ca,
         "Baustoff — Ziegel"@de,
@@ -899,7 +957,7 @@ p6_12:lat a skos:Concept ;
     skos:topConceptOf p6_12: .
 
 p6_12:leg a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "العنصر المكوِّن — خشب"@ar,
         "Element constitutiu — Fusta"@ca,
         "Baustoff — Holz"@de,
@@ -926,100 +984,8 @@ p6_12:leg a skos:Concept ;
         "Lemn"@ro ;
     skos:topConceptOf p6_12: .
 
-p6_12:mal a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "العنصر المكوِّن — ملاط جيري"@ar,
-        "Element constitutiu — Morter de calç"@ca,
-        "Baustoff — Kalkmörtel"@de,
-        "Δομικό στοιχείο — Ασβεστοκονίαμα"@el,
-        "Constituent element — Lime mortar"@en,
-        "Elemento constitutivo — Mortero de cal"@es,
-        "Élément constitutif — Mortier de chaux"@fr,
-        "Elemento costitutivo — Malta di calce"@it,
-        "Element składowy — Zaprawa wapienna"@pl,
-        "Elemento constitutivo — Argamassa de cal"@pt,
-        "Element constitutiv — Mortar de var"@ro ;
-    skos:inScheme p6_12: ;
-    skos:notation "MAL" ;
-    skos:prefLabel "ملاط جيري"@ar,
-        "Morter de calç"@ca,
-        "Kalkmörtel"@de,
-        "Ασβεστοκονίαμα"@el,
-        "Lime mortar"@en,
-        "Mortero de cal"@es,
-        "Mortier de chaux"@fr,
-        "Malta di calce"@it,
-        "Zaprawa wapienna"@pl,
-        "Argamassa de cal"@pt,
-        "Mortar de var"@ro ;
-    skos:topConceptOf p6_12: .
-
-p6_12:mat a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Elemento costitutivo — Malta di terra"@it ;
-    skos:inScheme p6_12: ;
-    skos:notation "MAT" ;
-    skos:prefLabel "ملاط ترابي"@ar,
-        "Morter de terra"@ca,
-        "Lehmmörtel"@de,
-        "Χωμάτινο κονίαμα"@el,
-        "Earth mortar"@en,
-        "Mortero de tierra"@es,
-        "Mortier de terre"@fr,
-        "Malta di terra"@it,
-        "Zaprawa gliniana"@pl,
-        "Argamassa de terra"@pt,
-        "Mortar de pământ"@ro ;
-    skos:topConceptOf p6_12: .
-
-p6_12:pie a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "العنصر المكوِّن — حجر مشذب"@ar,
-        "Element constitutiu — Pedra desbastada"@ca,
-        "Baustoff — Grob behauener Stein"@de,
-        "Δομικό στοιχείο — Αδρά λαξευμένη πέτρα"@el,
-        "Constituent element — Roughly dressed stone"@en,
-        "Elemento constitutivo — Piedra desbastada"@es,
-        "Élément constitutif — Pierre dégrossie"@fr,
-        "Elemento costitutivo — Pietra sbozzata"@it,
-        "Element składowy — Kamień wstępnie obrobiony"@pl,
-        "Elemento constitutivo — Pedra desbastada"@pt,
-        "Element constitutiv — Piatră cioplită grosier"@ro ;
-    skos:inScheme p6_12: ;
-    skos:notation "PIE" ;
-    skos:prefLabel "حجر مشذب"@ar,
-        "Pedra desbastada"@ca,
-        "Grob behauener Stein"@de,
-        "Αδρά λαξευμένη πέτρα"@el,
-        "Roughly dressed stone"@en,
-        "Piedra desbastada"@es,
-        "Pierre dégrossie"@fr,
-        "Pietra sbozzata"@it,
-        "Kamień wstępnie obrobiony"@pl,
-        "Pedra desbastada"@pt,
-        "Piatră cioplită grosier"@ro ;
-    skos:topConceptOf p6_12: .
-
-p6_12:psq a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Elemento costitutivo — Pietra squadrata"@it ;
-    skos:inScheme p6_12: ;
-    skos:notation "PSQ" ;
-    skos:prefLabel "حجر منحوت بزوايا قائمة"@ar,
-        "Pedra escairada"@ca,
-        "Quaderstein"@de,
-        "Ορθογωνισμένος λίθος"@el,
-        "Squared stone"@en,
-        "Piedra escuadrada"@es,
-        "Pierre équarrie"@fr,
-        "Pietra squadrata"@it,
-        "Kamień ciosany"@pl,
-        "Pedra esquadriada"@pt,
-        "Piatră ecarisată"@ro ;
-    skos:topConceptOf p6_12: .
-
 p6_12:sca a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "العنصر المكوِّن — شظية حجرية"@ar,
         "Element constitutiu — Ascla de pedra"@ca,
         "Baustoff — Steinsplitter"@de,
@@ -1047,7 +1013,7 @@ p6_12:sca a skos:Concept ;
     skos:topConceptOf p6_12: .
 
 p6_12:teg a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "العنصر المكوِّن — قرميد مسطح"@ar,
         "Element constitutiu — Teula plana"@ca,
         "Baustoff — Leistenziegel"@de,
@@ -1075,7 +1041,7 @@ p6_12:teg a skos:Concept ;
     skos:topConceptOf p6_12: .
 
 p6_13:ban a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.13 «Manufatti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.13 «Manufatti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "مصنوع — منضدة عمل"@ar,
         "Element construït — Banc de treball"@ca,
         "Einbau — Werkbank"@de,
@@ -1103,7 +1069,7 @@ p6_13:ban a skos:Concept ;
     skos:topConceptOf p6_13: .
 
 p6_13:can a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.13 «Manufatti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.13 «Manufatti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "مصنوع — قناة صغيرة"@ar,
         "Element construït — Canaleta"@ca,
         "Einbau — Rinne"@de,
@@ -1131,7 +1097,7 @@ p6_13:can a skos:Concept ;
     skos:topConceptOf p6_13: .
 
 p6_13:cis a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.13 «Manufatti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.13 «Manufatti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "مصنوع — صهريج"@ar,
         "Element construït — Cisterna"@ca,
         "Einbau — Zisterne"@de,
@@ -1159,7 +1125,7 @@ p6_13:cis a skos:Concept ;
     skos:topConceptOf p6_13: .
 
 p6_13:dol a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.13 «Manufatti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.13 «Manufatti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "مصنوع — دوليوم مثبت"@ar,
         "Element construït — Dòlium encastat"@ca,
         "Einbau — Eingelassenes Dolium"@de,
@@ -1187,7 +1153,7 @@ p6_13:dol a skos:Concept ;
     skos:topConceptOf p6_13: .
 
 p6_13:foc a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.13 «Manufatti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.13 «Manufatti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "مصنوع — موقد"@ar,
         "Element construït — Llar de foc"@ca,
         "Einbau — Herdstelle"@de,
@@ -1215,7 +1181,7 @@ p6_13:foc a skos:Concept ;
     skos:topConceptOf p6_13: .
 
 p6_13:mac a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.13 «Manufatti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.13 «Manufatti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "مصنوع — رحى"@ar,
         "Element construït — Mola"@ca,
         "Einbau — Mühlstein"@de,
@@ -1243,7 +1209,7 @@ p6_13:mac a skos:Concept ;
     skos:topConceptOf p6_13: .
 
 p6_13:man a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.13 «Manufatti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.13 «Manufatti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "مصنوع — معلف"@ar,
         "Element construït — Menjadora"@ca,
         "Einbau — Futterkrippe"@de,
@@ -1271,7 +1237,7 @@ p6_13:man a skos:Concept ;
     skos:topConceptOf p6_13: .
 
 p6_13:poz a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.13 «Manufatti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.13 «Manufatti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "مصنوع — بئر"@ar,
         "Element construït — Pou"@ca,
         "Einbau — Brunnen"@de,
@@ -1299,7 +1265,7 @@ p6_13:poz a skos:Concept ;
     skos:topConceptOf p6_13: .
 
 p6_13:sog a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.13 «Manufatti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.13 «Manufatti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "مصنوع — عتبة منحوتة"@ar,
         "Element construït — Llindar treballat"@ca,
         "Einbau — Bearbeitete Schwelle"@de,
@@ -1327,7 +1293,7 @@ p6_13:sog a skos:Concept ;
     skos:topConceptOf p6_13: .
 
 p6_13:vas a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.13 «Manufatti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.13 «Manufatti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "مصنوع — حوض"@ar,
         "Element construït — Bassa"@ca,
         "Einbau — Becken"@de,
@@ -1355,7 +1321,7 @@ p6_13:vas a skos:Concept ;
     skos:topConceptOf p6_13: .
 
 p6_14:abb a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.14 «Definizione fasi funzionali», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.14 «Definizione fasi funzionali», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "التعريف والمراحل الوظيفية — هجر"@ar,
         "Definició i fases funcionals — Abandonament"@ca,
         "Definition und Nutzungsphasen — Auflassung"@de,
@@ -1383,7 +1349,7 @@ p6_14:abb a skos:Concept ;
     skos:topConceptOf p6_14: .
 
 p6_14:amp a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.14 «Definizione fasi funzionali», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.14 «Definizione fasi funzionali», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "التعريف والمراحل الوظيفية — توسعة"@ar,
         "Definició i fases funcionals — Ampliació"@ca,
         "Definition und Nutzungsphasen — Erweiterung"@de,
@@ -1411,7 +1377,7 @@ p6_14:amp a skos:Concept ;
     skos:topConceptOf p6_14: .
 
 p6_14:cos a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.14 «Definizione fasi funzionali», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.14 «Definizione fasi funzionali», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "التعريف والمراحل الوظيفية — بناء"@ar,
         "Definició i fases funcionals — Construcció"@ca,
         "Definition und Nutzungsphasen — Errichtung"@de,
@@ -1439,7 +1405,7 @@ p6_14:cos a skos:Concept ;
     skos:topConceptOf p6_14: .
 
 p6_14:cro a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.14 «Definizione fasi funzionali», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.14 «Definizione fasi funzionali», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "التعريف والمراحل الوظيفية — انهيار"@ar,
         "Definició i fases funcionals — Enderroc"@ca,
         "Definition und Nutzungsphasen — Einsturz"@de,
@@ -1467,7 +1433,7 @@ p6_14:cro a skos:Concept ;
     skos:topConceptOf p6_14: .
 
 p6_14:res a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.14 «Definizione fasi funzionali», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.14 «Definizione fasi funzionali», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "التعريف والمراحل الوظيفية — ترميم"@ar,
         "Definició i fases funcionals — Restauració"@ca,
         "Definition und Nutzungsphasen — Restaurierung"@de,
@@ -1495,7 +1461,7 @@ p6_14:res a skos:Concept ;
     skos:topConceptOf p6_14: .
 
 p6_14:rif a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.14 «Definizione fasi funzionali», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.14 «Definizione fasi funzionali», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "التعريف والمراحل الوظيفية — إعادة بناء"@ar,
         "Definició i fases funcionals — Refacció"@ca,
         "Definition und Nutzungsphasen — Erneuerung"@de,
@@ -1523,7 +1489,7 @@ p6_14:rif a skos:Concept ;
     skos:topConceptOf p6_14: .
 
 p6_14:riu a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.14 «Definizione fasi funzionali», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.14 «Definizione fasi funzionali», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "التعريف والمراحل الوظيفية — إعادة استخدام"@ar,
         "Definició i fases funcionals — Reutilització"@ca,
         "Definition und Nutzungsphasen — Nachnutzung"@de,
@@ -1551,7 +1517,7 @@ p6_14:riu a skos:Concept ;
     skos:topConceptOf p6_14: .
 
 p6_14:spo a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.14 «Definizione fasi funzionali», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.14 «Definizione fasi funzionali», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "التعريف والمراحل الوظيفية — نهب مواد البناء"@ar,
         "Definició i fases funcionals — Espoli"@ca,
         "Definition und Nutzungsphasen — Ausraubung"@de,
@@ -1579,7 +1545,7 @@ p6_14:spo a skos:Concept ;
     skos:topConceptOf p6_14: .
 
 p6_14:tam a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.14 «Definizione fasi funzionali», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.14 «Definizione fasi funzionali», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "التعريف والمراحل الوظيفية — سدّ الفتحات"@ar,
         "Definició i fases funcionals — Tapiat"@ca,
         "Definition und Nutzungsphasen — Zusetzung"@de,
@@ -1607,7 +1573,7 @@ p6_14:tam a skos:Concept ;
     skos:topConceptOf p6_14: .
 
 p6_14:uso a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.14 «Definizione fasi funzionali», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.14 «Definizione fasi funzionali», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "التعريف والمراحل الوظيفية — استخدام"@ar,
         "Definició i fases funcionals — Ús"@ca,
         "Definition und Nutzungsphasen — Nutzung"@de,
@@ -1635,7 +1601,7 @@ p6_14:uso a skos:Concept ;
     skos:topConceptOf p6_14: .
 
 p6_15:abs a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.15 «Sviluppo planimetrico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.15 «Sviluppo planimetrico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "التطور المخططي — ذو حنية"@ar,
         "Desenvolupament en planta — Absidal"@ca,
         "Grundrissform — Apsidial"@de,
@@ -1663,7 +1629,7 @@ p6_15:abs a skos:Concept ;
     skos:topConceptOf p6_15: .
 
 p6_15:cir a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.15 «Sviluppo planimetrico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.15 «Sviluppo planimetrico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "التطور المخططي — دائري"@ar,
         "Desenvolupament en planta — Circular"@ca,
         "Grundrissform — Kreisförmig"@de,
@@ -1691,7 +1657,7 @@ p6_15:cir a skos:Concept ;
     skos:topConceptOf p6_15: .
 
 p6_15:cur a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.15 «Sviluppo planimetrico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.15 «Sviluppo planimetrico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "التطور المخططي — منحنٍ"@ar,
         "Desenvolupament en planta — Curvilini"@ca,
         "Grundrissform — Gekrümmt"@de,
@@ -1719,7 +1685,7 @@ p6_15:cur a skos:Concept ;
     skos:topConceptOf p6_15: .
 
 p6_15:irr a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.15 «Sviluppo planimetrico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.15 «Sviluppo planimetrico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "التطور المخططي — غير منتظم"@ar,
         "Desenvolupament en planta — Irregular"@ca,
         "Grundrissform — Unregelmäßig"@de,
@@ -1747,7 +1713,7 @@ p6_15:irr a skos:Concept ;
     skos:topConceptOf p6_15: .
 
 p6_15:non a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.15 «Sviluppo planimetrico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.15 «Sviluppo planimetrico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "التطور المخططي — غير قابل للتحديد"@ar,
         "Desenvolupament en planta — No determinable"@ca,
         "Grundrissform — Nicht bestimmbar"@de,
@@ -1775,7 +1741,7 @@ p6_15:non a skos:Concept ;
     skos:topConceptOf p6_15: .
 
 p6_15:qua a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.15 «Sviluppo planimetrico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.15 «Sviluppo planimetrico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "التطور المخططي — رباعي الأضلاع"@ar,
         "Desenvolupament en planta — Quadrangular"@ca,
         "Grundrissform — Viereckig"@de,
@@ -1802,54 +1768,8 @@ p6_15:qua a skos:Concept ;
         "Patrulater"@ro ;
     skos:topConceptOf p6_15: .
 
-p6_15:ret a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.15 «Sviluppo planimetrico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "التطور المخططي — مستقيم"@ar,
-        "Desenvolupament en planta — Rectilini"@ca,
-        "Grundrissform — Geradlinig"@de,
-        "Πλανιμετρική ανάπτυξη — Ευθύγραμμη"@el,
-        "Plan layout — Rectilinear"@en,
-        "Desarrollo planimétrico — Rectilíneo"@es,
-        "Développement en plan — Rectiligne"@fr,
-        "Sviluppo planimetrico — Rettilineo"@it,
-        "Układ planu — Prostoliniowy"@pl,
-        "Desenvolvimento planimétrico — Retilíneo"@pt,
-        "Dezvoltare în plan — Rectiliniu"@ro ;
-    skos:inScheme p6_15: ;
-    skos:notation "RET" ;
-    skos:prefLabel "مستقيم"@ar,
-        "Rectilini"@ca,
-        "Geradlinig"@de,
-        "Ευθύγραμμη"@el,
-        "Rectilinear"@en,
-        "Rectilíneo"@es,
-        "Rectiligne"@fr,
-        "Rettilineo"@it,
-        "Prostoliniowy"@pl,
-        "Retilíneo"@pt,
-        "Rectiliniu"@ro ;
-    skos:topConceptOf p6_15: .
-
-p6_15:rtg a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.15 «Sviluppo planimetrico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Sviluppo planimetrico — Rettangolare"@it ;
-    skos:inScheme p6_15: ;
-    skos:notation "RTG" ;
-    skos:prefLabel "مستطيل"@ar,
-        "Rectangular"@ca,
-        "Rechteckig"@de,
-        "Ορθογώνιο"@el,
-        "Rectangular"@en,
-        "Rectangular"@es,
-        "Rectangulaire"@fr,
-        "Rettangolare"@it,
-        "Prostokątny"@pl,
-        "Retangular"@pt,
-        "Rectangular"@ro ;
-    skos:topConceptOf p6_15: .
-
 p6_2:inc a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.2 «Categoria», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.2 «Categoria», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_2: ;
     skos:notation "INC" ;
     skos:prefLabel "غير مؤكدة"@ar,
@@ -1866,7 +1786,7 @@ p6_2:inc a skos:Concept ;
     skos:topConceptOf p6_2: .
 
 p6_2:se a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.2 «Categoria», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.2 «Categoria», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_2: ;
     skos:notation "SE" ;
     skos:prefLabel "منشأة كنسية"@ar,
@@ -1883,7 +1803,7 @@ p6_2:se a skos:Concept ;
     skos:topConceptOf p6_2: .
 
 p6_2:sp a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.2 «Categoria», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.2 «Categoria», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_2: ;
     skos:notation "SP" ;
     skos:prefLabel "منشأة خاصة"@ar,
@@ -1900,7 +1820,7 @@ p6_2:sp a skos:Concept ;
     skos:topConceptOf p6_2: .
 
 p6_2:stp a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.2 «Categoria», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.2 «Categoria», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_2: ;
     skos:notation "STP" ;
     skos:prefLabel "منشأة عامة"@ar,
@@ -1917,7 +1837,7 @@ p6_2:stp a skos:Concept ;
     skos:topConceptOf p6_2: .
 
 p6_3:an a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز AN يدل على المدرج"@ar,
         "La sigla AN indica l'amfiteatre"@ca,
         "Das Kürzel AN bezeichnet das Amphitheater"@de,
@@ -1945,7 +1865,7 @@ p6_3:an a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:ca a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز CA يشمل كل أنواع الأكواخ"@ar,
         "La sigla CA inclou qualsevol tipologia de cabana"@ca,
         "Das Kürzel CA umfasst jede Art von Hütte"@de,
@@ -1973,7 +1893,7 @@ p6_3:ca a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:cal a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز CAL يدل على فرن الجير"@ar,
         "La sigla CAL indica el forn de calç"@ca,
         "Das Kürzel CAL bezeichnet den Kalkofen"@de,
@@ -2001,7 +1921,7 @@ p6_3:cal a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:ci a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز CI يشمل كل أنواع الصهاريج"@ar,
         "La sigla CI inclou qualsevol tipologia de cisterna"@ca,
         "Das Kürzel CI umfasst jede Art von Zisterne"@de,
@@ -2029,7 +1949,7 @@ p6_3:ci a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:cl a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز CL يشمل قنوات تصريف المياه"@ar,
         "La sigla CL inclou les canaletes de desguàs de l'aigua"@ca,
         "Das Kürzel CL umfasst die Rinnen zur Wasserableitung"@de,
@@ -2057,7 +1977,7 @@ p6_3:cl a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:cm a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز CM يشمل كل أنواع الأسوار"@ar,
         "La sigla CM inclou qualsevol tipologia de recinte emmurallat"@ca,
         "Das Kürzel CM umfasst jede Art von Ringmauer"@de,
@@ -2085,7 +2005,7 @@ p6_3:cm a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:cn a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز CN يدل على القنوات"@ar,
         "La sigla CN indica els canals"@ca,
         "Das Kürzel CN bezeichnet Kanäle"@de,
@@ -2113,7 +2033,7 @@ p6_3:cn a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:ed a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز ED يشمل كل أنواع المباني"@ar,
         "La sigla ED inclou qualsevol tipologia d'edifici"@ca,
         "Das Kürzel ED umfasst jede Art von Gebäude"@de,
@@ -2141,7 +2061,7 @@ p6_3:ed a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:fg a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز FO يشمل كل أنواع المجارير"@ar,
         "La sigla FO inclou qualsevol tipologia de claveguera"@ca,
         "Das Kürzel FO umfasst jede Art von Kloake"@de,
@@ -2169,7 +2089,7 @@ p6_3:fg a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:fig a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز FIG يدل على ورش الفخار"@ar,
         "La sigla FIG indica terrisseries (figlinae)"@ca,
         "Das Kürzel FIG bezeichnet Figlinae (Töpferwerkstätten)"@de,
@@ -2197,7 +2117,7 @@ p6_3:fig a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:fo a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز FO يشمل كل أنواع الأفران"@ar,
         "La sigla FO inclou totes les tipologies de forn"@ca,
         "Das Kürzel FO umfasst alle Arten von Brennöfen"@de,
@@ -2225,7 +2145,7 @@ p6_3:fo a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:fof a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز FOF يدل على فرن المعادن"@ar,
         "La sigla FOF indica el forn de metall"@ca,
         "Das Kürzel FOF bezeichnet den Metallschmelzofen"@de,
@@ -2253,7 +2173,7 @@ p6_3:fof a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:fom a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز FOM يدل على فرن الطوب"@ar,
         "La sigla FOM indica el forn de maons"@ca,
         "Das Kürzel FOM bezeichnet den Ziegelofen"@de,
@@ -2281,7 +2201,7 @@ p6_3:fom a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:fov a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز FOV يدل على فرن الزجاج"@ar,
         "La sigla FOV indica el forn de vidre"@ca,
         "Das Kürzel FOV bezeichnet den Glasofen"@de,
@@ -2309,7 +2229,7 @@ p6_3:fov a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:fs a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز FS يدل على حفر الرمي"@ar,
         "La sigla FS indica les fosses d'abocament"@ca,
         "Das Kürzel FS bezeichnet Abfallgruben"@de,
@@ -2337,7 +2257,7 @@ p6_3:fs a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:inc a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_3: ;
     skos:notation "inc" ;
     skos:prefLabel "غير مؤكدة"@ar,
@@ -2354,7 +2274,7 @@ p6_3:inc a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:mag a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز MAG يشمل كل أنواع المخازن"@ar,
         "La sigla MAG inclou qualsevol tipologia de magatzem"@ca,
         "Das Kürzel MAG umfasst jede Art von Lagerhaus"@de,
@@ -2382,7 +2302,7 @@ p6_3:mag a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:mu a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز MU يشمل كل أنواع الجدران"@ar,
         "La sigla MU inclou qualsevol tipologia de mur"@ca,
         "Das Kürzel MU umfasst jede Art von Mauer"@de,
@@ -2410,7 +2330,7 @@ p6_3:mu a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:os a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز OS يدل على مستودع العظام"@ar,
         "La sigla OS indica l'ossera"@ca,
         "Das Kürzel OS bezeichnet das Ossuarium"@de,
@@ -2438,7 +2358,7 @@ p6_3:os a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:pa a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز PA يشمل كل أنواع الأرضيات"@ar,
         "La sigla PA inclou qualsevol tipologia de paviment"@ca,
         "Das Kürzel PA umfasst jede Art von Fußboden"@de,
@@ -2466,7 +2386,7 @@ p6_3:pa a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:pz a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز PZ يشمل كل أنواع الآبار"@ar,
         "La sigla PZ inclou qualsevol tipologia de pou"@ca,
         "Das Kürzel PZ umfasst jede Art von Brunnen"@de,
@@ -2494,7 +2414,7 @@ p6_3:pz a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:re a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز RE يشمل كل أنواع الأسيجة الجنائزية"@ar,
         "La sigla RE inclou qualsevol tipologia de recinte funerari"@ca,
         "Das Kürzel RE umfasst jede Art von Grabbezirk"@de,
@@ -2522,7 +2442,7 @@ p6_3:re a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:rpa a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز RPA يدل على حظائر الحيوانات"@ar,
         "La sigla RPA indica els tancats per a animals"@ca,
         "Das Kürzel RPA bezeichnet Viehpferche"@de,
@@ -2549,43 +2469,8 @@ p6_3:rpa a skos:Concept ;
         "Țarc pentru animale"@ro ;
     skos:topConceptOf p6_3: .
 
-p6_3:sa a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:inScheme p6_3: ;
-    skos:notation "SA" ;
-    skos:prefLabel "منشأة سكنية"@ar,
-        "Estructura d'habitatge"@ca,
-        "Wohnbau"@de,
-        "Οικιστική κατασκευή"@el,
-        "Dwelling structure"@en,
-        "Estructura de habitación"@es,
-        "Structure d'habitat"@fr,
-        "Struttura abitativa"@it,
-        "Budowla mieszkalna"@pl,
-        "Estrutura habitacional"@pt,
-        "Structură de locuire"@ro ;
-    skos:topConceptOf p6_3: .
-
-p6_3:sag a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "La sigla SA indica una struttura agricola"@it ;
-    skos:inScheme p6_3: ;
-    skos:notation "SAG" ;
-    skos:prefLabel "منشأة زراعية"@ar,
-        "Estructura agrícola"@ca,
-        "Landwirtschaftliche Struktur"@de,
-        "Αγροτική κατασκευή"@el,
-        "Agricultural structure"@en,
-        "Estructura agrícola"@es,
-        "Structure agricole"@fr,
-        "Struttura Agricola"@it,
-        "Konstrukcja rolnicza"@pl,
-        "Estrutura agrícola"@pt,
-        "Structură agricolă"@ro ;
-    skos:topConceptOf p6_3: .
-
 p6_3:sar a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز SAR يشمل أي نوع من المنشآت الحرفية"@ar,
         "La sigla SAR inclou qualsevol tipus d'estructura artesanal"@ca,
         "Das Kürzel SAR umfasst jede Art von Handwerksbau"@de,
@@ -2613,7 +2498,7 @@ p6_3:sar a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:scc a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_3: ;
     skos:notation "SCC" ;
     skos:prefLabel "منشأة لتخزين الحبوب"@ar,
@@ -2630,7 +2515,7 @@ p6_3:scc a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:sf a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_3: ;
     skos:notation "SF" ;
     skos:prefLabel "منشأة جنائزية"@ar,
@@ -2647,7 +2532,7 @@ p6_3:sf a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:si a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_3: ;
     skos:notation "SI" ;
     skos:prefLabel "منشأة مائية"@ar,
@@ -2664,7 +2549,7 @@ p6_3:si a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:sm a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_3: ;
     skos:notation "SM" ;
     skos:prefLabel "منشأة رهبانية"@ar,
@@ -2681,7 +2566,7 @@ p6_3:sm a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:st a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز ST يشمل كل أنواع الطرق"@ar,
         "La sigla ST inclou qualsevol tipologia de via"@ca,
         "Das Kürzel ST umfasst jede Art von Straße"@de,
@@ -2709,7 +2594,7 @@ p6_3:st a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:tb a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز TB يشمل كل أنواع القبور"@ar,
         "La sigla TB inclou qualsevol tipologia de tomba"@ca,
         "Das Kürzel TB umfasst jede Art von Grab"@de,
@@ -2737,7 +2622,7 @@ p6_3:tb a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:to a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز TO يدل على الأبراج"@ar,
         "La sigla TO indica les torres"@ca,
         "Das Kürzel TO bezeichnet Türme"@de,
@@ -2765,7 +2650,7 @@ p6_3:to a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:tor a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز TOR يشمل الأبراج الدفاعية الكبيرة"@ar,
         "La sigla TOR inclou les torrasses"@ca,
         "Das Kürzel TOR umfasst die Bastionen"@de,
@@ -2793,7 +2678,7 @@ p6_3:tor a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:va a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "الرمز VA يشمل كل أنواع الأحواض"@ar,
         "La sigla VA inclou qualsevol tipologia de bassa"@ca,
         "Das Kürzel VA umfasst jede Art von Becken"@de,
@@ -2821,7 +2706,7 @@ p6_3:va a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_3:ve a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "يُستخدم لكل طبقات التهوية الحجرية المسجلة في بطاقة المنشأة"@ar,
         "S'utilitza per a totes les cambres d'aire fitxades a la fitxa d'estructura"@ca,
         "Verwendet für alle im Strukturformular erfassten Drainageunterbauten"@de,
@@ -2849,7 +2734,7 @@ p6_3:ve a skos:Concept ;
     skos:topConceptOf p6_3: .
 
 p6_4:abs a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.4 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.4 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_4: ;
     skos:notation "ABS" ;
     skos:prefLabel "حنية"@ar,
@@ -2866,7 +2751,7 @@ p6_4:abs a skos:Concept ;
     skos:topConceptOf p6_4: .
 
 p6_4:fdg a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.4 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.4 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_4: ;
     skos:notation "fdg" ;
     skos:prefLabel "حفرة تخزين الحبوب"@ar,
@@ -2883,7 +2768,7 @@ p6_4:fdg a skos:Concept ;
     skos:topConceptOf p6_4: .
 
 p6_4:mur a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.4 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.4 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_4: ;
     skos:notation "MUR" ;
     skos:prefLabel "جدار"@ar,
@@ -2900,7 +2785,7 @@ p6_4:mur a skos:Concept ;
     skos:topConceptOf p6_4: .
 
 p6_4:par a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.4 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.4 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_4: ;
     skos:notation "PAR" ;
     skos:prefLabel "دعامة جدارية بارزة"@ar,
@@ -2917,7 +2802,7 @@ p6_4:par a skos:Concept ;
     skos:topConceptOf p6_4: .
 
 p6_4:pav a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.4 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.4 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_4: ;
     skos:notation "PAV" ;
     skos:prefLabel "تبليط"@ar,
@@ -2934,7 +2819,7 @@ p6_4:pav a skos:Concept ;
     skos:topConceptOf p6_4: .
 
 p6_4:tom a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.4 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.4 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_4: ;
     skos:notation "TOM" ;
     skos:prefLabel "قبر"@ar,
@@ -2951,7 +2836,7 @@ p6_4:tom a skos:Concept ;
     skos:topConceptOf p6_4: .
 
 p6_4:vas a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.4 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.4 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_4: ;
     skos:notation "VAS" ;
     skos:prefLabel "حوض"@ar,
@@ -2968,7 +2853,7 @@ p6_4:vas a skos:Concept ;
     skos:topConceptOf p6_4: .
 
 p6_5:bca a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_5: ;
     skos:notation "BCA" ;
     skos:prefLabel "حجارة جيرية مشذبة"@ar,
@@ -2985,7 +2870,7 @@ p6_5:bca a skos:Concept ;
     skos:topConceptOf p6_5: .
 
 p6_5:ca a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_5: ;
     skos:notation "CA" ;
     skos:prefLabel "كتل منحوتة من الحجر الرملي"@ar,
@@ -3002,7 +2887,7 @@ p6_5:ca a skos:Concept ;
     skos:topConceptOf p6_5: .
 
 p6_5:cc a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_5: ;
     skos:notation "CC" ;
     skos:prefLabel "كتل منحوتة من الحجر الجيري"@ar,
@@ -3019,7 +2904,7 @@ p6_5:cc a skos:Concept ;
     skos:topConceptOf p6_5: .
 
 p6_5:cio a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_5: ;
     skos:notation "CIO" ;
     skos:prefLabel "حصى"@ar,
@@ -3036,7 +2921,7 @@ p6_5:cio a skos:Concept ;
     skos:topConceptOf p6_5: .
 
 p6_5:cop a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_5: ;
     skos:notation "COP" ;
     skos:prefLabel "قرميد مقوس"@ar,
@@ -3053,7 +2938,7 @@ p6_5:cop a skos:Concept ;
     skos:topConceptOf p6_5: .
 
 p6_5:ct a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_5: ;
     skos:notation "CT" ;
     skos:prefLabel "كتل منحوتة من الطف"@ar,
@@ -3070,7 +2955,7 @@ p6_5:ct a skos:Concept ;
     skos:topConceptOf p6_5: .
 
 p6_5:fla a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_5: ;
     skos:notation "FLA" ;
     skos:prefLabel "كسر آجر"@ar,
@@ -3087,7 +2972,7 @@ p6_5:fla a skos:Concept ;
     skos:topConceptOf p6_5: .
 
 p6_5:ghi a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_5: ;
     skos:notation "GHI" ;
     skos:prefLabel "حصباء"@ar,
@@ -3104,7 +2989,7 @@ p6_5:ghi a skos:Concept ;
     skos:topConceptOf p6_5: .
 
 p6_5:lat a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_5: ;
     skos:notation "lat" ;
     skos:prefLabel "آجر"@ar,
@@ -3121,7 +3006,7 @@ p6_5:lat a skos:Concept ;
     skos:topConceptOf p6_5: .
 
 p6_5:mal a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_5: ;
     skos:notation "MAL" ;
     skos:prefLabel "ملاط"@ar,
@@ -3138,7 +3023,7 @@ p6_5:mal a skos:Concept ;
     skos:topConceptOf p6_5: .
 
 p6_5:mat a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_5: ;
     skos:notation "MAT" ;
     skos:prefLabel "طوب"@ar,
@@ -3155,7 +3040,7 @@ p6_5:mat a skos:Concept ;
     skos:topConceptOf p6_5: .
 
 p6_5:pez a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_5: ;
     skos:notation "PEZ" ;
     skos:prefLabel "كسر حجر جيري"@ar,
@@ -3172,7 +3057,7 @@ p6_5:pez a skos:Concept ;
     skos:topConceptOf p6_5: .
 
 p6_5:teg a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_5: ;
     skos:notation "TEG" ;
     skos:prefLabel "قرميد مسطح"@ar,
@@ -3189,7 +3074,7 @@ p6_5:teg a skos:Concept ;
     skos:topConceptOf p6_5: .
 
 p6_6:ape a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_6: ;
     skos:notation "APE" ;
     skos:prefLabel "فتحة"@ar,
@@ -3206,7 +3091,7 @@ p6_6:ape a skos:Concept ;
     skos:topConceptOf p6_6: .
 
 p6_6:bp a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_6: ;
     skos:notation "BP" ;
     skos:prefLabel "ثقب السقالة"@ar,
@@ -3222,25 +3107,8 @@ p6_6:bp a skos:Concept ;
         "Gaură de schelă"@ro ;
     skos:topConceptOf p6_6: .
 
-p6_6:cl a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:inScheme p6_6: ;
-    skos:notation "CL" ;
-    skos:prefLabel "قناة السكيب"@ar,
-        "Canal de libació"@ca,
-        "Libationskanal"@de,
-        "Αγωγός σπονδών"@el,
-        "Libation channel"@en,
-        "Canal libatorio"@es,
-        "Conduit à libations"@fr,
-        "Canale libatorio"@it,
-        "Kanał libacyjny"@pl,
-        "Canal de libações"@pt,
-        "Canal pentru libații"@ro ;
-    skos:topConceptOf p6_6: .
-
 p6_6:cor a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_6: ;
     skos:notation "COR" ;
     skos:prefLabel "ممر"@ar,
@@ -3257,7 +3125,7 @@ p6_6:cor a skos:Concept ;
     skos:topConceptOf p6_6: .
 
 p6_6:cus a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_6: ;
     skos:notation "CUS" ;
     skos:prefLabel "وسادة"@ar,
@@ -3274,7 +3142,7 @@ p6_6:cus a skos:Concept ;
     skos:topConceptOf p6_6: .
 
 p6_6:foc a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_6: ;
     skos:notation "FOC" ;
     skos:prefLabel "موقد"@ar,
@@ -3291,7 +3159,7 @@ p6_6:foc a skos:Concept ;
     skos:topConceptOf p6_6: .
 
 p6_6:inf a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_6: ;
     skos:notation "INF" ;
     skos:prefLabel "فرش من السرخس"@ar,
@@ -3308,7 +3176,7 @@ p6_6:inf a skos:Concept ;
     skos:topConceptOf p6_6: .
 
 p6_6:ing a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_6: ;
     skos:notation "ING" ;
     skos:prefLabel "مدخل"@ar,
@@ -3325,7 +3193,7 @@ p6_6:ing a skos:Concept ;
     skos:topConceptOf p6_6: .
 
 p6_6:pav a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_6: ;
     skos:notation "pav" ;
     skos:prefLabel "مستوى الأرضية"@ar,
@@ -3342,7 +3210,7 @@ p6_6:pav a skos:Concept ;
     skos:topConceptOf p6_6: .
 
 p6_7:alt a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.7 «Tipo misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.7 «Tipo misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_7: ;
     skos:notation "ALT" ;
     skos:prefLabel "ارتفاع"@ar,
@@ -3359,7 +3227,7 @@ p6_7:alt a skos:Concept ;
     skos:topConceptOf p6_7: .
 
 p6_7:dia a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.7 «Tipo misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.7 «Tipo misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_7: ;
     skos:notation "DIA" ;
     skos:prefLabel "قطر"@ar,
@@ -3376,7 +3244,7 @@ p6_7:dia a skos:Concept ;
     skos:topConceptOf p6_7: .
 
 p6_7:lar a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.7 «Tipo misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.7 «Tipo misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_7: ;
     skos:notation "LAR" ;
     skos:prefLabel "عرض"@ar,
@@ -3393,7 +3261,7 @@ p6_7:lar a skos:Concept ;
     skos:topConceptOf p6_7: .
 
 p6_7:lun a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.7 «Tipo misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.7 «Tipo misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_7: ;
     skos:notation "LUN" ;
     skos:prefLabel "طول"@ar,
@@ -3410,7 +3278,7 @@ p6_7:lun a skos:Concept ;
     skos:topConceptOf p6_7: .
 
 p6_7:pro a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.7 «Tipo misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.7 «Tipo misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_7: ;
     skos:notation "PRO" ;
     skos:prefLabel "عمق"@ar,
@@ -3427,7 +3295,7 @@ p6_7:pro a skos:Concept ;
     skos:topConceptOf p6_7: .
 
 p6_7:spe a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.7 «Tipo misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.7 «Tipo misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_7: ;
     skos:notation "SPE" ;
     skos:prefLabel "سماكة"@ar,
@@ -3444,7 +3312,7 @@ p6_7:spe a skos:Concept ;
     skos:topConceptOf p6_7: .
 
 p6_8:m a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.8 «Unità di misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.8 «Unità di misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p6_8: ;
     skos:notation "m" ;
     skos:prefLabel "أمتار"@ar,
@@ -3460,54 +3328,8 @@ p6_8:m a skos:Concept ;
         "Metri"@ro ;
     skos:topConceptOf p6_8: .
 
-p6_9:acv a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Elementi architettonici — Architrave"@it ;
-    skos:inScheme p6_9: ;
-    skos:notation "ACV" ;
-    skos:prefLabel "عتبة علوية"@ar,
-        "Arquitrau"@ca,
-        "Architrav"@de,
-        "Επιστύλιο"@el,
-        "Architrave"@en,
-        "Arquitrabe"@es,
-        "Architrave"@fr,
-        "Architrave"@it,
-        "Architraw"@pl,
-        "Arquitrave"@pt,
-        "Arhitravă"@ro ;
-    skos:topConceptOf p6_9: .
-
-p6_9:arc a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "عناصر معمارية — قوس"@ar,
-        "Elements arquitectònics — Arc"@ca,
-        "Architekturelemente — Bogen"@de,
-        "Αρχιτεκτονικά στοιχεία — Τόξο"@el,
-        "Architectural elements — Arch"@en,
-        "Elementos arquitectónicos — Arco"@es,
-        "Éléments architecturaux — Arc"@fr,
-        "Elementi architettonici — Arco"@it,
-        "Elementy architektoniczne — Łuk"@pl,
-        "Elementos arquitetónicos — Arco"@pt,
-        "Elemente arhitecturale — Arc"@ro ;
-    skos:inScheme p6_9: ;
-    skos:notation "ARC" ;
-    skos:prefLabel "قوس"@ar,
-        "Arc"@ca,
-        "Bogen"@de,
-        "Τόξο"@el,
-        "Arch"@en,
-        "Arco"@es,
-        "Arc"@fr,
-        "Arco"@it,
-        "Łuk"@pl,
-        "Arco"@pt,
-        "Arc"@ro ;
-    skos:topConceptOf p6_9: .
-
 p6_9:col a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "عناصر معمارية — عمود"@ar,
         "Elements arquitectònics — Columna"@ca,
         "Architekturelemente — Säule"@de,
@@ -3535,7 +3357,7 @@ p6_9:col a skos:Concept ;
     skos:topConceptOf p6_9: .
 
 p6_9:cop a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "عناصر معمارية — سقف"@ar,
         "Elements arquitectònics — Coberta"@ca,
         "Architekturelemente — Bedachung"@de,
@@ -3563,7 +3385,7 @@ p6_9:cop a skos:Concept ;
     skos:topConceptOf p6_9: .
 
 p6_9:fon a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "عناصر معمارية — أساس"@ar,
         "Elements arquitectònics — Fonament"@ca,
         "Architekturelemente — Fundament"@de,
@@ -3591,7 +3413,7 @@ p6_9:fon a skos:Concept ;
     skos:topConceptOf p6_9: .
 
 p6_9:gra a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "عناصر معمارية — درجة"@ar,
         "Elements arquitectònics — Graó"@ca,
         "Architekturelemente — Stufe"@de,
@@ -3619,7 +3441,7 @@ p6_9:gra a skos:Concept ;
     skos:topConceptOf p6_9: .
 
 p6_9:mur a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "عناصر معمارية — جدار"@ar,
         "Elements arquitectònics — Mur"@ca,
         "Architekturelemente — Mauer"@de,
@@ -3647,7 +3469,7 @@ p6_9:mur a skos:Concept ;
     skos:topConceptOf p6_9: .
 
 p6_9:par a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "عناصر معمارية — واجهة الجدار"@ar,
         "Elements arquitectònics — Parament"@ca,
         "Architekturelemente — Mauerschale"@de,
@@ -3675,7 +3497,7 @@ p6_9:par a skos:Concept ;
     skos:topConceptOf p6_9: .
 
 p6_9:pav a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "عناصر معمارية — أرضية"@ar,
         "Elements arquitectònics — Paviment"@ca,
         "Architekturelemente — Fußboden"@de,
@@ -3703,7 +3525,7 @@ p6_9:pav a skos:Concept ;
     skos:topConceptOf p6_9: .
 
 p6_9:pil a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "عناصر معمارية — دعامة"@ar,
         "Elements arquitectònics — Pilar"@ca,
         "Architekturelemente — Pfeiler"@de,
@@ -3731,7 +3553,7 @@ p6_9:pil a skos:Concept ;
     skos:topConceptOf p6_9: .
 
 p6_9:sog a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "عناصر معمارية — عتبة"@ar,
         "Elements arquitectònics — Llindar"@ca,
         "Architekturelemente — Schwelle"@de,
@@ -3759,7 +3581,7 @@ p6_9:sog a skos:Concept ;
     skos:topConceptOf p6_9: .
 
 p6_9:sti a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "عناصر معمارية — قائمة الباب"@ar,
         "Elements arquitectònics — Brancal"@ca,
         "Architekturelemente — Gewände"@de,
@@ -3787,7 +3609,7 @@ p6_9:sti a skos:Concept ;
     skos:topConceptOf p6_9: .
 
 p6_9:vol a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "عناصر معمارية — قبو"@ar,
         "Elements arquitectònics — Volta"@ca,
         "Architekturelemente — Gewölbe"@de,
@@ -3815,7 +3637,7 @@ p6_9:vol a skos:Concept ;
     skos:topConceptOf p6_9: .
 
 p6_9:zoc a skos:Concept ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "عناصر معمارية — قاعدة الجدار"@ar,
         "Elements arquitectònics — Sòcol"@ca,
         "Architekturelemente — Sockel"@de,
@@ -3842,19 +3664,373 @@ p6_9:zoc a skos:Concept ;
         "Soclu"@ro ;
     skos:topConceptOf p6_9: .
 
+p6_11:esn a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Prospetto — Esterno"@it ;
+    skos:inScheme p6_11: ;
+    skos:notation "ESN" ;
+    skos:prefLabel "خارجي"@ar,
+        "Exterior"@ca,
+        "Außen"@de,
+        "Εξωτερικά"@el,
+        "External"@en,
+        "Exterior"@es,
+        "Extérieur"@fr,
+        "Esterno"@it,
+        "Zewnętrzny"@pl,
+        "Exterior"@pt,
+        "Exterior"@ro ;
+    skos:topConceptOf p6_11: .
+
+p6_11:ne a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Prospetto — Nord-est"@it ;
+    skos:inScheme p6_11: ;
+    skos:notation "NE" ;
+    skos:prefLabel "شمال شرق"@ar,
+        "Nord-est"@ca,
+        "Nordost"@de,
+        "Βορειοανατολικά"@el,
+        "North-east"@en,
+        "Noreste"@es,
+        "Nord-est"@fr,
+        "Nord-est"@it,
+        "Północny wschód"@pl,
+        "Nordeste"@pt,
+        "Nord-est"@ro ;
+    skos:topConceptOf p6_11: .
+
+p6_11:no a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Prospetto — Nord-ovest"@it ;
+    skos:inScheme p6_11: ;
+    skos:notation "NO" ;
+    skos:prefLabel "شمال غرب"@ar,
+        "Nord-oest"@ca,
+        "Nordwest"@de,
+        "Βορειοδυτικά"@el,
+        "North-west"@en,
+        "Noroeste"@es,
+        "Nord-ouest"@fr,
+        "Nord-ovest"@it,
+        "Północny zachód"@pl,
+        "Noroeste"@pt,
+        "Nord-vest"@ro ;
+    skos:topConceptOf p6_11: .
+
+p6_11:nor a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "واجهة — شمال"@ar,
+        "Alçat — Nord"@ca,
+        "Ansicht — Nord"@de,
+        "Όψη — Βόρεια"@el,
+        "Elevation — North"@en,
+        "Alzado — Norte"@es,
+        "Élévation — Nord"@fr,
+        "Prospetto — Nord"@it,
+        "Elewacja — Północ"@pl,
+        "Alçado — Norte"@pt,
+        "Elevație — Nord"@ro ;
+    skos:inScheme p6_11: ;
+    skos:notation "NOR" ;
+    skos:prefLabel "شمال"@ar,
+        "Nord"@ca,
+        "Nord"@de,
+        "Βόρεια"@el,
+        "North"@en,
+        "Norte"@es,
+        "Nord"@fr,
+        "Nord"@it,
+        "Północ"@pl,
+        "Norte"@pt,
+        "Nord"@ro ;
+    skos:topConceptOf p6_11: .
+
+p6_11:se a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Prospetto — Sud-est"@it ;
+    skos:inScheme p6_11: ;
+    skos:notation "SE" ;
+    skos:prefLabel "جنوب شرق"@ar,
+        "Sud-est"@ca,
+        "Südost"@de,
+        "Νοτιοανατολικά"@el,
+        "South-east"@en,
+        "Sureste"@es,
+        "Sud-est"@fr,
+        "Sud-est"@it,
+        "Południowy wschód"@pl,
+        "Sudeste"@pt,
+        "Sud-est"@ro ;
+    skos:topConceptOf p6_11: .
+
+p6_11:so a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Prospetto — Sud-ovest"@it ;
+    skos:inScheme p6_11: ;
+    skos:notation "SO" ;
+    skos:prefLabel "جنوب غرب"@ar,
+        "Sud-oest"@ca,
+        "Südwest"@de,
+        "Νοτιοδυτικά"@el,
+        "South-west"@en,
+        "Suroeste"@es,
+        "Sud-ouest"@fr,
+        "Sud-ovest"@it,
+        "Południowy zachód"@pl,
+        "Sudoeste"@pt,
+        "Sud-vest"@ro ;
+    skos:topConceptOf p6_11: .
+
+p6_12:mal a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "العنصر المكوِّن — ملاط جيري"@ar,
+        "Element constitutiu — Morter de calç"@ca,
+        "Baustoff — Kalkmörtel"@de,
+        "Δομικό στοιχείο — Ασβεστοκονίαμα"@el,
+        "Constituent element — Lime mortar"@en,
+        "Elemento constitutivo — Mortero de cal"@es,
+        "Élément constitutif — Mortier de chaux"@fr,
+        "Elemento costitutivo — Malta di calce"@it,
+        "Element składowy — Zaprawa wapienna"@pl,
+        "Elemento constitutivo — Argamassa de cal"@pt,
+        "Element constitutiv — Mortar de var"@ro ;
+    skos:inScheme p6_12: ;
+    skos:notation "MAL" ;
+    skos:prefLabel "ملاط جيري"@ar,
+        "Morter de calç"@ca,
+        "Kalkmörtel"@de,
+        "Ασβεστοκονίαμα"@el,
+        "Lime mortar"@en,
+        "Mortero de cal"@es,
+        "Mortier de chaux"@fr,
+        "Malta di calce"@it,
+        "Zaprawa wapienna"@pl,
+        "Argamassa de cal"@pt,
+        "Mortar de var"@ro ;
+    skos:topConceptOf p6_12: .
+
+p6_12:mat a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Elemento costitutivo — Malta di terra"@it ;
+    skos:inScheme p6_12: ;
+    skos:notation "MAT" ;
+    skos:prefLabel "ملاط ترابي"@ar,
+        "Morter de terra"@ca,
+        "Lehmmörtel"@de,
+        "Χωμάτινο κονίαμα"@el,
+        "Earth mortar"@en,
+        "Mortero de tierra"@es,
+        "Mortier de terre"@fr,
+        "Malta di terra"@it,
+        "Zaprawa gliniana"@pl,
+        "Argamassa de terra"@pt,
+        "Mortar de pământ"@ro ;
+    skos:topConceptOf p6_12: .
+
+p6_12:pie a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "العنصر المكوِّن — حجر مشذب"@ar,
+        "Element constitutiu — Pedra desbastada"@ca,
+        "Baustoff — Grob behauener Stein"@de,
+        "Δομικό στοιχείο — Αδρά λαξευμένη πέτρα"@el,
+        "Constituent element — Roughly dressed stone"@en,
+        "Elemento constitutivo — Piedra desbastada"@es,
+        "Élément constitutif — Pierre dégrossie"@fr,
+        "Elemento costitutivo — Pietra sbozzata"@it,
+        "Element składowy — Kamień wstępnie obrobiony"@pl,
+        "Elemento constitutivo — Pedra desbastada"@pt,
+        "Element constitutiv — Piatră cioplită grosier"@ro ;
+    skos:inScheme p6_12: ;
+    skos:notation "PIE" ;
+    skos:prefLabel "حجر مشذب"@ar,
+        "Pedra desbastada"@ca,
+        "Grob behauener Stein"@de,
+        "Αδρά λαξευμένη πέτρα"@el,
+        "Roughly dressed stone"@en,
+        "Piedra desbastada"@es,
+        "Pierre dégrossie"@fr,
+        "Pietra sbozzata"@it,
+        "Kamień wstępnie obrobiony"@pl,
+        "Pedra desbastada"@pt,
+        "Piatră cioplită grosier"@ro ;
+    skos:topConceptOf p6_12: .
+
+p6_12:psq a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Elemento costitutivo — Pietra squadrata"@it ;
+    skos:inScheme p6_12: ;
+    skos:notation "PSQ" ;
+    skos:prefLabel "حجر منحوت بزوايا قائمة"@ar,
+        "Pedra escairada"@ca,
+        "Quaderstein"@de,
+        "Ορθογωνισμένος λίθος"@el,
+        "Squared stone"@en,
+        "Piedra escuadrada"@es,
+        "Pierre équarrie"@fr,
+        "Pietra squadrata"@it,
+        "Kamień ciosany"@pl,
+        "Pedra esquadriada"@pt,
+        "Piatră ecarisată"@ro ;
+    skos:topConceptOf p6_12: .
+
+p6_15:ret a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.15 «Sviluppo planimetrico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "التطور المخططي — مستقيم"@ar,
+        "Desenvolupament en planta — Rectilini"@ca,
+        "Grundrissform — Geradlinig"@de,
+        "Πλανιμετρική ανάπτυξη — Ευθύγραμμη"@el,
+        "Plan layout — Rectilinear"@en,
+        "Desarrollo planimétrico — Rectilíneo"@es,
+        "Développement en plan — Rectiligne"@fr,
+        "Sviluppo planimetrico — Rettilineo"@it,
+        "Układ planu — Prostoliniowy"@pl,
+        "Desenvolvimento planimétrico — Retilíneo"@pt,
+        "Dezvoltare în plan — Rectiliniu"@ro ;
+    skos:inScheme p6_15: ;
+    skos:notation "RET" ;
+    skos:prefLabel "مستقيم"@ar,
+        "Rectilini"@ca,
+        "Geradlinig"@de,
+        "Ευθύγραμμη"@el,
+        "Rectilinear"@en,
+        "Rectilíneo"@es,
+        "Rectiligne"@fr,
+        "Rettilineo"@it,
+        "Prostoliniowy"@pl,
+        "Retilíneo"@pt,
+        "Rectiliniu"@ro ;
+    skos:topConceptOf p6_15: .
+
+p6_15:rtg a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.15 «Sviluppo planimetrico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Sviluppo planimetrico — Rettangolare"@it ;
+    skos:inScheme p6_15: ;
+    skos:notation "RTG" ;
+    skos:prefLabel "مستطيل"@ar,
+        "Rectangular"@ca,
+        "Rechteckig"@de,
+        "Ορθογώνιο"@el,
+        "Rectangular"@en,
+        "Rectangular"@es,
+        "Rectangulaire"@fr,
+        "Rettangolare"@it,
+        "Prostokątny"@pl,
+        "Retangular"@pt,
+        "Rectangular"@ro ;
+    skos:topConceptOf p6_15: .
+
+p6_3:sa a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p6_3: ;
+    skos:notation "SA" ;
+    skos:prefLabel "منشأة سكنية"@ar,
+        "Estructura d'habitatge"@ca,
+        "Wohnbau"@de,
+        "Οικιστική κατασκευή"@el,
+        "Dwelling structure"@en,
+        "Estructura de habitación"@es,
+        "Structure d'habitat"@fr,
+        "Struttura abitativa"@it,
+        "Budowla mieszkalna"@pl,
+        "Estrutura habitacional"@pt,
+        "Structură de locuire"@ro ;
+    skos:topConceptOf p6_3: .
+
+p6_3:sag a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "La sigla SA indica una struttura agricola"@it ;
+    skos:inScheme p6_3: ;
+    skos:notation "SAG" ;
+    skos:prefLabel "منشأة زراعية"@ar,
+        "Estructura agrícola"@ca,
+        "Landwirtschaftliche Struktur"@de,
+        "Αγροτική κατασκευή"@el,
+        "Agricultural structure"@en,
+        "Estructura agrícola"@es,
+        "Structure agricole"@fr,
+        "Struttura Agricola"@it,
+        "Konstrukcja rolnicza"@pl,
+        "Estrutura agrícola"@pt,
+        "Structură agricolă"@ro ;
+    skos:topConceptOf p6_3: .
+
+p6_6:cl a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p6_6: ;
+    skos:notation "CL" ;
+    skos:prefLabel "قناة السكيب"@ar,
+        "Canal de libació"@ca,
+        "Libationskanal"@de,
+        "Αγωγός σπονδών"@el,
+        "Libation channel"@en,
+        "Canal libatorio"@es,
+        "Conduit à libations"@fr,
+        "Canale libatorio"@it,
+        "Kanał libacyjny"@pl,
+        "Canal de libações"@pt,
+        "Canal pentru libații"@ro ;
+    skos:topConceptOf p6_6: .
+
 p6_8: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.8 «Unità di misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.33.4-alpha" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.8 «Unità di misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
     skos:hasTopConcept p6_8:m ;
     skos:prefLabel "pyArchInit — Scheda Struttura, 6.8 Unità di misura"@it .
+
+p6_9:acv a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Elementi architettonici — Architrave"@it ;
+    skos:inScheme p6_9: ;
+    skos:notation "ACV" ;
+    skos:prefLabel "عتبة علوية"@ar,
+        "Arquitrau"@ca,
+        "Architrav"@de,
+        "Επιστύλιο"@el,
+        "Architrave"@en,
+        "Arquitrabe"@es,
+        "Architrave"@fr,
+        "Architrave"@it,
+        "Architraw"@pl,
+        "Arquitrave"@pt,
+        "Arhitravă"@ro ;
+    skos:topConceptOf p6_9: .
+
+p6_9:arc a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "عناصر معمارية — قوس"@ar,
+        "Elements arquitectònics — Arc"@ca,
+        "Architekturelemente — Bogen"@de,
+        "Αρχιτεκτονικά στοιχεία — Τόξο"@el,
+        "Architectural elements — Arch"@en,
+        "Elementos arquitectónicos — Arco"@es,
+        "Éléments architecturaux — Arc"@fr,
+        "Elementi architettonici — Arco"@it,
+        "Elementy architektoniczne — Łuk"@pl,
+        "Elementos arquitetónicos — Arco"@pt,
+        "Elemente arhitecturale — Arc"@ro ;
+    skos:inScheme p6_9: ;
+    skos:notation "ARC" ;
+    skos:prefLabel "قوس"@ar,
+        "Arc"@ca,
+        "Bogen"@de,
+        "Τόξο"@el,
+        "Arch"@en,
+        "Arco"@es,
+        "Arc"@fr,
+        "Arco"@it,
+        "Łuk"@pl,
+        "Arco"@pt,
+        "Arc"@ro ;
+    skos:topConceptOf p6_9: .
 
 p6_2: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.2 «Categoria», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.33.4-alpha" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.2 «Categoria», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
     skos:hasTopConcept p6_2:inc,
         p6_2:se,
         p6_2:sp,
@@ -3864,8 +4040,8 @@ p6_2: a skos:ConceptScheme ;
 p6_7: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.7 «Tipo misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.33.4-alpha" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.7 «Tipo misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
     skos:hasTopConcept p6_7:alt,
         p6_7:dia,
         p6_7:lar,
@@ -3877,8 +4053,8 @@ p6_7: a skos:ConceptScheme ;
 p6_4: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.4 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.33.4-alpha" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.4 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
     skos:hasTopConcept p6_4:abs,
         p6_4:fdg,
         p6_4:mur,
@@ -3891,8 +4067,8 @@ p6_4: a skos:ConceptScheme ;
 p6_15: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.15 «Sviluppo planimetrico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.33.4-alpha" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.15 «Sviluppo planimetrico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
     skos:hasTopConcept p6_15:abs,
         p6_15:cir,
         p6_15:cur,
@@ -3903,27 +4079,11 @@ p6_15: a skos:ConceptScheme ;
         p6_15:rtg ;
     skos:prefLabel "pyArchInit — Scheda Struttura, 6.15 Sviluppo planimetrico"@it .
 
-p6_6: a skos:ConceptScheme ;
-    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
-    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.33.4-alpha" ;
-    skos:hasTopConcept p6_6:ape,
-        p6_6:bp,
-        p6_6:cl,
-        p6_6:cor,
-        p6_6:cus,
-        p6_6:foc,
-        p6_6:inf,
-        p6_6:ing,
-        p6_6:pav ;
-    skos:prefLabel "pyArchInit — Scheda Struttura, 6.6 Tipologia elemento strutturale"@it .
-
 p6_10: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.10 «Fattori agenti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.33.4-alpha" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.10 «Fattori agenti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
     skos:hasTopConcept p6_10:att,
         p6_10:cro,
         p6_10:dil,
@@ -3936,28 +4096,11 @@ p6_10: a skos:ConceptScheme ;
         p6_10:veg ;
     skos:prefLabel "pyArchInit — Scheda Struttura, 6.10 Fattori agenti"@it .
 
-p6_11: a skos:ConceptScheme ;
-    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
-    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.33.4-alpha" ;
-    skos:hasTopConcept p6_11:esn,
-        p6_11:est,
-        p6_11:int,
-        p6_11:ne,
-        p6_11:no,
-        p6_11:nor,
-        p6_11:ove,
-        p6_11:se,
-        p6_11:so,
-        p6_11:sud ;
-    skos:prefLabel "pyArchInit — Scheda Struttura, 6.11 Prospetto ingresso"@it .
-
 p6_13: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.13 «Manufatti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.33.4-alpha" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.13 «Manufatti», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
     skos:hasTopConcept p6_13:ban,
         p6_13:can,
         p6_13:cis,
@@ -3973,8 +4116,8 @@ p6_13: a skos:ConceptScheme ;
 p6_14: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.14 «Definizione fasi funzionali», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.33.4-alpha" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.14 «Definizione fasi funzionali», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
     skos:hasTopConcept p6_14:abb,
         p6_14:amp,
         p6_14:cos,
@@ -3987,11 +4130,27 @@ p6_14: a skos:ConceptScheme ;
         p6_14:uso ;
     skos:prefLabel "pyArchInit — Scheda Struttura, 6.14 Definizione fasi funzionali"@it .
 
+p6_6: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.6 «Tipologia elemento strutturale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p6_6:ape,
+        p6_6:bp,
+        p6_6:cl,
+        p6_6:cor,
+        p6_6:cus,
+        p6_6:foc,
+        p6_6:inf,
+        p6_6:ing,
+        p6_6:pav ;
+    skos:prefLabel "pyArchInit — Scheda Struttura, 6.6 Tipologia elemento strutturale"@it .
+
 p6_1: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.33.4-alpha" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.1 «Sigla struttura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
     skos:hasTopConcept p6_1:abs,
         p6_1:can,
         p6_1:ed,
@@ -4007,30 +4166,28 @@ p6_1: a skos:ConceptScheme ;
     skos:prefLabel "pyArchInit — Scheda Struttura, 6.1 Sigla struttura"@it ;
     skos:scopeNote "Αποχετευτικός αγωγός"@el .
 
-p6_12: a skos:ConceptScheme ;
+p6_11: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.33.4-alpha" ;
-    skos:hasTopConcept p6_12:cio,
-        p6_12:coc,
-        p6_12:cop,
-        p6_12:int,
-        p6_12:lat,
-        p6_12:leg,
-        p6_12:mal,
-        p6_12:mat,
-        p6_12:pie,
-        p6_12:psq,
-        p6_12:sca,
-        p6_12:teg ;
-    skos:prefLabel "pyArchInit — Scheda Struttura, 6.12 Elementi costitutivi"@it .
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.11 «Prospetto ingresso», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p6_11:esn,
+        p6_11:est,
+        p6_11:int,
+        p6_11:ne,
+        p6_11:no,
+        p6_11:nor,
+        p6_11:ove,
+        p6_11:se,
+        p6_11:so,
+        p6_11:sud ;
+    skos:prefLabel "pyArchInit — Scheda Struttura, 6.11 Prospetto ingresso"@it .
 
 p6_5: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.33.4-alpha" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.5 «Materiali impiegati», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
     skos:hasTopConcept p6_5:bca,
         p6_5:ca,
         p6_5:cc,
@@ -4046,11 +4203,30 @@ p6_5: a skos:ConceptScheme ;
         p6_5:teg ;
     skos:prefLabel "pyArchInit — Scheda Struttura, 6.5 Materiali impiegati"@it .
 
+p6_12: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.12 «Elementi costitutivi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p6_12:cio,
+        p6_12:coc,
+        p6_12:cop,
+        p6_12:int,
+        p6_12:lat,
+        p6_12:leg,
+        p6_12:mal,
+        p6_12:mat,
+        p6_12:pie,
+        p6_12:psq,
+        p6_12:sca,
+        p6_12:teg ;
+    skos:prefLabel "pyArchInit — Scheda Struttura, 6.12 Elementi costitutivi"@it .
+
 p6_9: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.33.4-alpha" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.9 «Elementi architettonici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
     skos:hasTopConcept p6_9:acv,
         p6_9:arc,
         p6_9:col,
@@ -4070,8 +4246,8 @@ p6_9: a skos:ConceptScheme ;
 p6_3: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.33.4-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.33.4-alpha" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), struttura_table 6.3 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
     skos:hasTopConcept p6_3:an,
         p6_3:ca,
         p6_3:cal,

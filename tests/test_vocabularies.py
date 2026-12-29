@@ -131,8 +131,9 @@ def test_a_provisional_stand_in_is_ours_and_resolvable(sid):
 
 
 @pytest.mark.parametrize("sid", sorted(i for i, s in CARDS.items() if s.get("unverified_languages")))
-def test_unverified_languages_only_on_a_module_of_ours(sid):
-    assert CARDS[sid].get("origin") == "originated"
+def test_unverified_languages_only_on_a_module_kept_here(sid):
+    """Ours, or somebody else's whose SKOS file lives here (pyArchInit)."""
+    assert CARDS[sid].get("origin") == "originated" or sid in LOCAL
 
 
 @pytest.mark.parametrize("row", alignments(), ids=lambda r: f"{r[0]}:{r[1]['source']['concept'].rsplit('/', 1)[-1]}")
