@@ -4,6 +4,13 @@ Thank you for wanting to add to the Extended Matrix vocabularies. This page
 says what a contribution must carry and how it is reviewed. It is short on
 purpose: when something is not covered, open an issue and ask.
 
+**Is it a vocabulary you are bringing?** A list of terms, yes. The columns of a
+database that use those terms go into a package of
+[em-profiles](https://github.com/ExtendedMatrix/em-profiles), which cites the list:
+see [The data provider's guide](https://github.com/ExtendedMatrix/em-profiles/blob/main/docs/data-provider.md). All the ways
+to contribute are in
+[Contributing to Extended Matrix](https://docs.extendedmatrix.org/en/1.6/onboarding.html).
+
 ## How a change arrives
 
 1. **Open an issue** when you want to propose a new module, a new profile or a
