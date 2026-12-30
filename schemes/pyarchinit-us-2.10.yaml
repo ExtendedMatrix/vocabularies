@@ -3,7 +3,7 @@ scheme:
   id: pyarchinit-us-2.10
   authority: pyArchInit
   origin: external
-  version: 5.33.5-alpha
+  version: 5.34.0-alpha
   lifecycle: proposed
   curators:
   - '@zalmoxes-laran'

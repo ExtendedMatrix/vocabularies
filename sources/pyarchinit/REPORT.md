@@ -1,12 +1,12 @@
-# pyArchInit thesaurus → SKOS — rapporto (5.33.5-alpha)
+# pyArchInit thesaurus → SKOS — rapporto (5.34.0-alpha)
 
 Generato da `tools/pyarchinit_thesaurus_to_skos.py`. Dice che cosa è entrato, che cosa è rimasto fuori e quali voci lo strumento non ha potuto collegare fra le lingue, invece di inventare.
 
 ## In numeri
 
 - liste di base portate in SKOS: 100, in 13 moduli
-- concetti in uso: 824; collegati in più lingue dalla sigla: 819
-- concetti ritirati, che restano nei file come deprecati: 176, di cui 162 con il rimando a quello che li sostituisce
+- concetti in uso: 830; collegati in più lingue dalla sigla: 825
+- concetti ritirati, che restano nei file come deprecati: 177, di cui 162 con il rimando a quello che li sostituisce
 - concetti con l'inglese e senza l'italiano: 5
 - sigle ambigue (la stessa sigla, nella stessa lista e lingua, per voci diverse): 0
 - descrizioni condivise da più voci di una lista, portate sulla lista e non sulle voci: 222
@@ -111,6 +111,7 @@ pyArchInit non le ha più; l'indirizzo resta, con `owl:deprecated true`. L'elenc
 - `inventario-materiali/3.10/percentuale` «Percentuale» → `inventario-materiali/3.10/pct`
 - `lapidei/5.2/mar-marmo-bianco` «Marmo bianco» → `lapidei/5.2/mar`
 - `lapidei/5.2/mar-marmo-colorato` «Marmo colorato» → `lapidei/5.2/mac`
+- `pottery/11.6/md` «Media» → nessuna voce la sostituisce
 - `pottery/11.8/bs` «Ingobbio nero» → `pottery/11.8/slb`
 - `pottery/11.8/ws` «Ingobbio bianco» → `pottery/11.8/slw`
 - `sito/1.1/sop` «Sondaggi preventivi» → `sito/1.1/son`
