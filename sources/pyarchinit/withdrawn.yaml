@@ -562,6 +562,36 @@ withdrawn:
     «Materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite
   withdrawn: 5.33.5-alpha
   replaced_by: lapidei/5.2/mac
+- concept: pottery/11.6/md
+  table: Pottery
+  notation: MD
+  labels:
+    ar: متوسط
+    ca: Mitjana
+    de: Mittel
+    el: Μέση
+    en: Medium
+    es: Media
+    fr: Moyenne
+    it: Media
+    pl: Średnioziarnista
+    pt: Média
+    ro: Medie
+  definitions:
+    ar: فخار متوسط
+    ca: Ceràmica mitjana
+    de: Mittlere Ware
+    el: Μέση κεραμική
+    en: Medium ware
+    es: Cerámica media
+    fr: Céramique moyenne
+    it: Ceramica media
+    pl: Ceramika średnioziarnista
+    pt: Cerâmica média
+    ro: Ceramică medie
+  source: pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.6 «Tipo ceramica»,
+    database d'esempio resources/dbfiles/pyarchinit_db.sqlite
+  withdrawn: 5.34.0-alpha
 - concept: pottery/11.8/bs
   table: Pottery
   notation: BS

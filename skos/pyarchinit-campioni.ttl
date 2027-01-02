@@ -1,5 +1,5 @@
 # pyArchInit — Scheda Campioni: le liste di base del thesaurus in SKOS.
-# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit 5.33.5-alpha); non modificare a mano:
+# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit 5.34.0-alpha); non modificare a mano:
 # si rigenera dal database di pyArchInit.
 # Termini: pyArchInit, di Enzo Cocca e dei contributori, licenza GPL-2.0-or-later (vedi LICENSING.md).
 # Origin: external. I termini sono come pyArchInit li scrive; nessuna traduzione aggiunta.
@@ -29,7 +29,7 @@ p4_1:oss-osso-umano a skos:Concept ;
     skos:prefLabel "Osso umano"@it .
 
 p4_1:car a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "نوع العينة — فحم"@ar,
         "Tipus de mostra — Carbó"@ca,
         "Probentyp — Holzkohle"@de,
@@ -57,7 +57,7 @@ p4_1:car a skos:Concept ;
     skos:topConceptOf p4_1: .
 
 p4_1:cer a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "نوع العينة — فخار"@ar,
         "Tipus de mostra — Ceràmica"@ca,
         "Probentyp — Keramik"@de,
@@ -85,7 +85,7 @@ p4_1:cer a skos:Concept ;
     skos:topConceptOf p4_1: .
 
 p4_1:int a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "نوع العينة — لياسة"@ar,
         "Tipus de mostra — Arrebossat"@ca,
         "Probentyp — Putz"@de,
@@ -113,7 +113,7 @@ p4_1:int a skos:Concept ;
     skos:topConceptOf p4_1: .
 
 p4_1:leg a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "نوع العينة — خشب"@ar,
         "Tipus de mostra — Fusta"@ca,
         "Probentyp — Holz"@de,
@@ -141,7 +141,7 @@ p4_1:leg a skos:Concept ;
     skos:topConceptOf p4_1: .
 
 p4_1:mal a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "نوع العينة — ملاط"@ar,
         "Tipus de mostra — Morter"@ca,
         "Probentyp — Mörtel"@de,
@@ -169,7 +169,7 @@ p4_1:mal a skos:Concept ;
     skos:topConceptOf p4_1: .
 
 p4_1:met a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "نوع العينة — معدن"@ar,
         "Tipus de mostra — Metall"@ca,
         "Probentyp — Metall"@de,
@@ -197,7 +197,7 @@ p4_1:met a skos:Concept ;
     skos:topConceptOf p4_1: .
 
 p4_1:pol a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "نوع العينة — حبوب اللقاح"@ar,
         "Tipus de mostra — Pòl·lens"@ca,
         "Probentyp — Pollen"@de,
@@ -225,7 +225,7 @@ p4_1:pol a skos:Concept ;
     skos:topConceptOf p4_1: .
 
 p4_1:sed a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "نوع العينة — رسوبيات"@ar,
         "Tipus de mostra — Sediment"@ca,
         "Probentyp — Sediment"@de,
@@ -253,7 +253,7 @@ p4_1:sed a skos:Concept ;
     skos:topConceptOf p4_1: .
 
 p4_1:sem a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "نوع العينة — بذور متفحمة"@ar,
         "Tipus de mostra — Llavors carbonitzades"@ca,
         "Probentyp — Verkohlte Samen"@de,
@@ -281,7 +281,7 @@ p4_1:sem a skos:Concept ;
     skos:topConceptOf p4_1: .
 
 p4_1:ter a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "نوع العينة — تربة"@ar,
         "Tipus de mostra — Terra"@ca,
         "Probentyp — Erde"@de,
@@ -309,7 +309,7 @@ p4_1:ter a skos:Concept ;
     skos:topConceptOf p4_1: .
 
 p4_1:oss a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "نوع العينة — عظم حيواني"@ar,
         "Tipus de mostra — Os animal"@ca,
         "Probentyp — Tierknochen"@de,
@@ -337,7 +337,7 @@ p4_1:oss a skos:Concept ;
     skos:topConceptOf p4_1: .
 
 p4_1:osu a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "Tipo di campione — Osso umano"@it ;
     skos:inScheme p4_1: ;
     skos:notation "OSU" ;
@@ -357,8 +357,8 @@ p4_1:osu a skos:Concept ;
 p4_1: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.33.5-alpha" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.34.0-alpha" ;
     skos:hasTopConcept p4_1:car,
         p4_1:cer,
         p4_1:int,

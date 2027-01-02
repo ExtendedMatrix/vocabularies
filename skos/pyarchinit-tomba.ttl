@@ -1,5 +1,5 @@
 # pyArchInit — Scheda Tomba: le liste di base del thesaurus in SKOS.
-# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit 5.33.5-alpha); non modificare a mano:
+# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit 5.34.0-alpha); non modificare a mano:
 # si rigenera dal database di pyArchInit.
 # Termini: pyArchInit, di Enzo Cocca e dei contributori, licenza GPL-2.0-or-later (vedi LICENSING.md).
 # Origin: external. I termini sono come pyArchInit li scrive; nessuna traduzione aggiunta.
@@ -33,7 +33,7 @@ p7_3:las-lastre-litiche a skos:Concept ;
     skos:prefLabel "Lastre litiche"@it .
 
 p7_1:cre a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.1 «Tipo rituale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.1 «Tipo rituale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p7_1: ;
     skos:notation "CRE" ;
     skos:prefLabel "حرق الجثة"@ar,
@@ -50,7 +50,7 @@ p7_1:cre a skos:Concept ;
     skos:topConceptOf p7_1: .
 
 p7_1:inu a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.1 «Tipo rituale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.1 «Tipo rituale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p7_1: ;
     skos:notation "INU" ;
     skos:prefLabel "دفن"@ar,
@@ -67,7 +67,7 @@ p7_1:inu a skos:Concept ;
     skos:topConceptOf p7_1: .
 
 p7_2:buo a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.2 «Stato di conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.2 «Stato di conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "حالة الحفظ — جيد"@ar,
         "Estat de conservació — Bo"@ca,
         "Erhaltungszustand — Gut"@de,
@@ -95,7 +95,7 @@ p7_2:buo a skos:Concept ;
     skos:topConceptOf p7_2: .
 
 p7_2:dis a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.2 «Stato di conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.2 «Stato di conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "حالة الحفظ — مقبول"@ar,
         "Estat de conservació — Acceptable"@ca,
         "Erhaltungszustand — Befriedigend"@de,
@@ -123,7 +123,7 @@ p7_2:dis a skos:Concept ;
     skos:topConceptOf p7_2: .
 
 p7_2:non a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.2 «Stato di conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.2 «Stato di conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "حالة الحفظ — غير قابل للتحديد"@ar,
         "Estat de conservació — No determinable"@ca,
         "Erhaltungszustand — Nicht bestimmbar"@de,
@@ -151,7 +151,7 @@ p7_2:non a skos:Concept ;
     skos:topConceptOf p7_2: .
 
 p7_2:ott a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.2 «Stato di conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.2 «Stato di conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "حالة الحفظ — ممتاز"@ar,
         "Estat de conservació — Excel·lent"@ca,
         "Erhaltungszustand — Sehr gut"@de,
@@ -179,7 +179,7 @@ p7_2:ott a skos:Concept ;
     skos:topConceptOf p7_2: .
 
 p7_2:sca a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.2 «Stato di conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.2 «Stato di conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "حالة الحفظ — ضعيف"@ar,
         "Estat de conservació — Escàs"@ca,
         "Erhaltungszustand — Mangelhaft"@de,
@@ -207,7 +207,7 @@ p7_2:sca a skos:Concept ;
     skos:topConceptOf p7_2: .
 
 p7_3:ass a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.3 «Tipo copertura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.3 «Tipo copertura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "نوع الغطاء — غائب"@ar,
         "Tipus de coberta — Absent"@ca,
         "Abdeckungsart — Fehlend"@de,
@@ -235,7 +235,7 @@ p7_3:ass a skos:Concept ;
     skos:topConceptOf p7_3: .
 
 p7_3:cop a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.3 «Tipo copertura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.3 «Tipo copertura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "نوع الغطاء — قرميد مقوس"@ar,
         "Tipus de coberta — Teules corbes"@ca,
         "Abdeckungsart — Hohlziegel"@de,
@@ -263,7 +263,7 @@ p7_3:cop a skos:Concept ;
     skos:topConceptOf p7_3: .
 
 p7_3:lat a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.3 «Tipo copertura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.3 «Tipo copertura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "نوع الغطاء — آجر"@ar,
         "Tipus de coberta — Materials latericis"@ca,
         "Abdeckungsart — Ziegelmaterial"@de,
@@ -291,7 +291,7 @@ p7_3:lat a skos:Concept ;
     skos:topConceptOf p7_3: .
 
 p7_3:nud a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.3 «Tipo copertura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.3 «Tipo copertura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "نوع الغطاء — تربة عارية"@ar,
         "Tipus de coberta — Terra nua"@ca,
         "Abdeckungsart — Bloße Erde"@de,
@@ -319,7 +319,7 @@ p7_3:nud a skos:Concept ;
     skos:topConceptOf p7_3: .
 
 p7_3:teg a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.3 «Tipo copertura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.3 «Tipo copertura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p7_3: ;
     skos:notation "TEG" ;
     skos:prefLabel "قرميد مسطح"@ar,
@@ -336,7 +336,7 @@ p7_3:teg a skos:Concept ;
     skos:topConceptOf p7_3: .
 
 p7_3:ter a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.3 «Tipo copertura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.3 «Tipo copertura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "نوع الغطاء — تربة الردم"@ar,
         "Tipus de coberta — Terra de reompliment"@ca,
         "Abdeckungsart — Erdverfüllung"@de,
@@ -364,7 +364,7 @@ p7_3:ter a skos:Concept ;
     skos:topConceptOf p7_3: .
 
 p7_4:cap a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.4 «Tipo tomba», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.4 «Tipo tomba», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p7_4: ;
     skos:notation "CAP" ;
     skos:prefLabel "سقف من القرميد على شكل جملون (كابوتشينا)"@ar,
@@ -381,7 +381,7 @@ p7_4:cap a skos:Concept ;
     skos:topConceptOf p7_4: .
 
 p7_4:cas a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.4 «Tipo tomba», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.4 «Tipo tomba», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "قبر بصندوق من الآجر"@ar,
         "Tomba de caixa de material latericià"@ca,
         "Ziegelkistengrab"@de,
@@ -409,7 +409,7 @@ p7_4:cas a skos:Concept ;
     skos:topConceptOf p7_4: .
 
 p7_4:enc a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.4 «Tipo tomba», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.4 «Tipo tomba», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p7_4: ;
     skos:notation "ENC" ;
     skos:prefLabel "دفن في جرة (Enchytrismos)"@ar,
@@ -426,7 +426,7 @@ p7_4:enc a skos:Concept ;
     skos:topConceptOf p7_4: .
 
 p7_4:fos a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.4 «Tipo tomba», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.4 «Tipo tomba», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "نوع الحاوية — حفرة ترابية"@ar,
         "Tipus de contenidor — Fossa simple"@ca,
         "Behältnisart — Einfache Erdgrube"@de,
@@ -454,7 +454,7 @@ p7_4:fos a skos:Concept ;
     skos:topConceptOf p7_4: .
 
 p7_4:tnt a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.4 «Tipo tomba», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.4 «Tipo tomba», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p7_4: ;
     skos:notation "TNT" ;
     skos:prefLabel "حفرة في التربة العارية"@ar,
@@ -471,7 +471,7 @@ p7_4:tnt a skos:Concept ;
     skos:topConceptOf p7_4: .
 
 p7_6:pri a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.6 «Tipo deposizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.6 «Tipo deposizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p7_6: ;
     skos:notation "PRI" ;
     skos:prefLabel "أولي"@ar,
@@ -488,7 +488,7 @@ p7_6:pri a skos:Concept ;
     skos:topConceptOf p7_6: .
 
 p7_6:sec a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.6 «Tipo deposizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.6 «Tipo deposizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p7_6: ;
     skos:notation "SEC" ;
     skos:prefLabel "ثانوي"@ar,
@@ -505,7 +505,7 @@ p7_6:sec a skos:Concept ;
     skos:topConceptOf p7_6: .
 
 p7_7:bis a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.7 «Tipo sepoltura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.7 «Tipo sepoltura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p7_7: ;
     skos:notation "BIS" ;
     skos:prefLabel "مزدوج"@ar,
@@ -522,7 +522,7 @@ p7_7:bis a skos:Concept ;
     skos:topConceptOf p7_7: .
 
 p7_7:sin a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.7 «Tipo sepoltura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.7 «Tipo sepoltura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p7_7: ;
     skos:notation "SIN" ;
     skos:prefLabel "فردي"@ar,
@@ -539,7 +539,7 @@ p7_7:sin a skos:Concept ;
     skos:topConceptOf p7_7: .
 
 p7_3:las a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.3 «Tipo copertura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.3 «Tipo copertura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p7_3: ;
     skos:notation "LAS" ;
     skos:prefLabel "بلاطة"@ar,
@@ -556,7 +556,7 @@ p7_3:las a skos:Concept ;
     skos:topConceptOf p7_3: .
 
 p7_3:lli a skos:Concept ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.3 «Tipo copertura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.3 «Tipo copertura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:definition "Tipo di copertura — Lastre litiche"@it ;
     skos:inScheme p7_3: ;
     skos:notation "LLI" ;
@@ -576,8 +576,8 @@ p7_3:lli a skos:Concept ;
 p7_1: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.1 «Tipo rituale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.33.5-alpha" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.1 «Tipo rituale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.34.0-alpha" ;
     skos:hasTopConcept p7_1:cre,
         p7_1:inu ;
     skos:prefLabel "pyArchInit — Scheda Tomba, 7.1 Tipo rituale"@it .
@@ -585,8 +585,8 @@ p7_1: a skos:ConceptScheme ;
 p7_6: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.6 «Tipo deposizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.33.5-alpha" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.6 «Tipo deposizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.34.0-alpha" ;
     skos:hasTopConcept p7_6:pri,
         p7_6:sec ;
     skos:prefLabel "pyArchInit — Scheda Tomba, 7.6 Tipo deposizione"@it .
@@ -594,8 +594,8 @@ p7_6: a skos:ConceptScheme ;
 p7_7: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.7 «Tipo sepoltura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.33.5-alpha" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.7 «Tipo sepoltura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.34.0-alpha" ;
     skos:hasTopConcept p7_7:bis,
         p7_7:sin ;
     skos:prefLabel "pyArchInit — Scheda Tomba, 7.7 Tipo sepoltura"@it .
@@ -603,8 +603,8 @@ p7_7: a skos:ConceptScheme ;
 p7_2: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.2 «Stato di conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.33.5-alpha" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.2 «Stato di conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.34.0-alpha" ;
     skos:hasTopConcept p7_2:buo,
         p7_2:dis,
         p7_2:non,
@@ -615,8 +615,8 @@ p7_2: a skos:ConceptScheme ;
 p7_4: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.4 «Tipo tomba», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.33.5-alpha" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.4 «Tipo tomba», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.34.0-alpha" ;
     skos:hasTopConcept p7_4:cap,
         p7_4:cas,
         p7_4:enc,
@@ -627,8 +627,8 @@ p7_4: a skos:ConceptScheme ;
 p7_3: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.3 «Tipo copertura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.33.5-alpha" ;
+    dct:source "pyArchInit 5.34.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tomba_table 7.3 «Tipo copertura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.34.0-alpha" ;
     skos:hasTopConcept p7_3:ass,
         p7_3:cop,
         p7_3:las,
